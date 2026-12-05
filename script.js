@@ -6,7 +6,7 @@ const CONFIG = {
   // Hizmet başlangıç fiyatları (TL, KDV hariç). Sadece rakamları değiştirmeniz yeterli.
   prices: {
     drawing: 750,    // İmalat resmi        — pafta başı
-    model3d: 1500,   // 3D modelleme        — parça başı
+    model3d: 1700,   // 3D modelleme        — parça başı
     sheet:   1000,   // Sac metal açınım    — parça başı
     weld:    5000,   // Kaynaklı konstr.    — proje başı
     fea:     5000,   // Mukavemet analizi   — analiz başı
