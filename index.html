@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MeshCAD Engineering | İmalat Resmi, 3D Modelleme ve Mukavemet Analizi</title>
+  <meta name="description" content="MeshCAD Engineering: imalat resmi, 3D modelleme, sac metal açınım, kaynaklı konstrüksiyon, mukavemet analizi (FEA) ve tersine mühendislik. 4 kişilik mühendislik ekibi, 8-24 saatte teklif.">
+  <meta name="theme-color" content="#05070a">
+  <link rel="canonical" href="https://meshcadengineering.com/">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="MeshCAD Engineering">
+  <meta property="og:title" content="MeshCAD Engineering | Mechanical Design & Engineering">
+  <meta property="og:description" content="İmalat resmi, 3D modelleme, sac metal açınım, kaynaklı konstrüksiyon ve mukavemet analizi. 8-24 saatte teklif.">
+  <meta property="og:url" content="https://meshcadengineering.com/">
+  <meta property="og:image" content="https://meshcadengineering.com/assets/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "MeshCAD Engineering",
+    "url": "https://meshcadengineering.com/",
+    "logo": "https://meshcadengineering.com/assets/logo-full.png",
+    "image": "https://meshcadengineering.com/assets/og-image.jpg",
+    "description": "Mechanical design & engineering: manufacturing drawings, 3D modelling, sheet metal, welded structures, FEA and reverse engineering.",
+    "email": "meshcad.engineering@gmail.com",
+    "telephone": "+905466624411",
+    "areaServed": "Worldwide",
+    "sameAs": ["https://www.instagram.com/meshcad_engineering"]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main" data-i18n="skip">İçeriğe geç</a>
+
+  <div class="bg" aria-hidden="true">
+    <div class="bg-grid"></div>
+    <canvas id="mesh"></canvas>
+    <div class="bg-vignette"></div>
+  </div>
+
+  <div class="topbar">
+    <div class="wrap">
+      <span class="avail"><i></i><span data-i18n="top.avail">Yeni projeler için müsaitiz</span></span>
+      <div class="topbar-right">
+        <span data-i18n="top.region">Uzaktan çalışma · Dünya geneli</span>
+        <a class="tel" href="tel:+905466624411">+90 546 662 44 11</a>
+        <div class="lang" role="group" aria-label="Language">
+          <button type="button" data-lang="tr" aria-pressed="true">TR</button>
+          <button type="button" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <header class="nav">
+    <div class="wrap">
+      <a class="brand" href="#top" aria-label="MeshCAD Engineering"><img src="assets/logo-full.png" alt="MeshCAD Engineering" width="200" height="43"></a>
+      <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span></button>
+      <nav class="menu" id="menu" aria-label="Main">
+        <a href="#services" data-i18n="nav.services">Hizmetler</a>
+        <a href="#why" data-i18n="nav.why">Neden MeshCAD</a>
+        <a href="#process" data-i18n="nav.process">Süreç</a>
+        <a href="#pricing" data-i18n="nav.pricing">Fiyatlar</a>
+        <a href="#faq" data-i18n="nav.faq">SSS</a>
+        <a href="#contact" data-i18n="nav.contact">İletişim</a>
+        <a class="btn btn-primary btn-sm" href="#contact" data-i18n="nav.cta">Teklif al</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="top">
+      <div class="wrap hero-grid">
+        <div>
+          <h1 data-i18n="hero.title">Üretilebilir tasarım. Sahadan gelen mühendislik.</h1>
+          <p class="lead" data-i18n="hero.lead">İmalat resmi, 3D modelleme, sac metal açınım, kaynaklı konstrüksiyon ve mukavemet analizi. Dört kişilik makine mühendisliği ekibimiz çizimi, atölyede ne olacağını düşünerek hazırlar.</p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#contact" data-i18n="hero.cta1">Fiyat teklifi al</a>
+            <a class="btn btn-ghost" href="https://wa.me/905466624411?text=Merhaba%2C%20MeshCAD%20ile%20bir%20proje%20hakk%C4%B1nda%20konu%C5%9Fmak%20istiyorum." target="_blank" rel="noopener">
+              <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16.04 3C9.4 3 4.01 8.38 4.01 15.02c0 2.12.55 4.19 1.6 6.01L4 29l8.17-1.57a12 12 0 0 0 3.87.64h.01C22.68 28.07 28 22.69 28 16.05 28 9.4 22.68 3 16.04 3Zm0 22.04c-1.2 0-2.38-.32-3.4-.93l-.24-.15-4.85.93.98-4.72-.16-.25a9.9 9.9 0 0 1-1.52-5.26c0-5.48 4.46-9.94 9.95-9.94 5.48 0 9.94 4.46 9.94 9.94 0 5.49-4.46 9.38-8.7 10.38Zm5.45-7.42c-.3-.15-1.77-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.27-.47-2.42-1.5-.9-.8-1.5-1.78-1.67-2.08-.17-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.7.63.71.23 1.36.2 1.88.12.57-.09 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35Z"/></svg>
+              <span data-i18n="hero.cta2">WhatsApp'tan yaz</span>
+            </a>
+          </div>
+          <div class="facts">
+            <div><b data-i18n="fact1.v">8–24 saat</b><span data-i18n="fact1.l">Teklif süresi</span></div>
+            <div><b data-i18n="fact2.v">4 kişi</b><span data-i18n="fact2.l">Mühendislik ekibi</span></div>
+            <div><b data-i18n="fact3.v">Uzaktan</b><span data-i18n="fact3.l">Dünya geneli çalışma</span></div>
+          </div>
+        </div>
+
+        <figure class="drawing" style="margin:0">
+          <svg id="gears" viewBox="0 0 560 470" role="img" aria-labelledby="gearsTitle">
+            <title id="gearsTitle">Birbirine geçen iki dişli: Z24 ve Z12, modül 12</title>
+            <defs>
+              <linearGradient id="gfill" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#e9edf2" stop-opacity=".16"/>
+                <stop offset="1" stop-color="#8a94a3" stop-opacity=".05"/>
+              </linearGradient>
+            </defs>
+            <!-- eksen çizgileri -->
+            <line class="centerline" x1="24" y1="236" x2="540" y2="236"/>
+            <line class="centerline" x1="210" y1="52" x2="210" y2="414"/>
+            <line class="centerline" x1="426" y1="124" x2="426" y2="414"/>
+            <!-- bölüm daireleri -->
+            <circle cx="210" cy="236" r="144" fill="none" stroke="#7fb0dc" stroke-width=".8" stroke-dasharray="6 5" opacity=".55"/>
+            <circle cx="426" cy="236" r="72" fill="none" stroke="#7fb0dc" stroke-width=".8" stroke-dasharray="6 5" opacity=".55"/>
+            <!-- dişli A -->
+            <g class="gear-a" id="gearA">
+              <path id="gearAPath" fill="url(#gfill)" stroke="#e4e8ee" stroke-width="1.6" stroke-linejoin="round"/>
+              <circle cx="210" cy="236" r="44" fill="none" stroke="#c9ced6" stroke-width="1.3"/>
+              <circle cx="210" cy="236" r="18" fill="#05070a" stroke="#e4e8ee" stroke-width="1.4"/>
+              <g id="gearAHoles" fill="#05070a" stroke="#c9ced6" stroke-width="1.2"></g>
+            </g>
+            <!-- dişli B -->
+            <g transform="rotate(195 426 236)">
+              <g class="gear-b" id="gearB">
+                <path id="gearBPath" fill="url(#gfill)" stroke="#e4e8ee" stroke-width="1.6" stroke-linejoin="round"/>
+                <circle cx="426" cy="236" r="28" fill="none" stroke="#c9ced6" stroke-width="1.3"/>
+                <circle cx="426" cy="236" r="12" fill="#05070a" stroke="#e4e8ee" stroke-width="1.4"/>
+                <rect x="423" y="219" width="6" height="8" fill="#05070a" stroke="#e4e8ee" stroke-width="1"/>
+              </g>
+            </g>
+            <!-- ölçü çizgisi -->
+            <g class="dimline">
+              <line x1="210" y1="424" x2="426" y2="424"/>
+              <line x1="210" y1="414" x2="210" y2="434"/>
+              <line x1="426" y1="414" x2="426" y2="434"/>
+              <path d="M210 424l9-3.5v7zM426 424l-9-3.5v7z" fill="#7fb0dc" stroke="none"/>
+            </g>
+            <text class="dimtext" x="318" y="416" text-anchor="middle">a = 216</text>
+            <text class="dimtext" x="24" y="40">Z24 · m12</text>
+            <text class="dimtext" x="426" y="112" text-anchor="middle">Z12 · m12</text>
+            <text class="dimtext" x="540" y="40" text-anchor="end">i = 2 : 1</text>
+          </svg>
+          <figcaption><span data-i18n="draw.cap1">Pafta 01 · Dişli mekanizması</span><span data-i18n="draw.cap2">Ölçüler mm · Malzeme: 42CrMo4</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <div class="sectors">
+      <div class="wrap">
+        <p data-i18n="sectors.t">Çalışma alanlarımız</p>
+        <ul>
+          <li data-i18n="sectors.1">Çelik konstrüksiyon</li>
+          <li data-i18n="sectors.2">Makine ve ekipman</li>
+          <li data-i18n="sectors.3">Sac işleme</li>
+          <li data-i18n="sectors.4">Endüstriyel tesis</li>
+          <li data-i18n="sectors.5">Prototip ve ürün geliştirme</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- ================= HİZMETLER ================= -->
+    <section class="section" id="services">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="kicker" data-i18n="services.k">Hizmetler</div>
+          <h2 data-i18n="services.h">Ne yaptırabilirsiniz?</h2>
+          <p data-i18n="services.p">Altı hizmet, altı net fiyat başlangıcı. Kapsam dışına çıkan bir şey olursa önce size sorulur.</p>
+        </div>
+
+        <div class="services">
+          <div class="tablist" role="tablist" aria-label="Hizmetler" data-i18n-aria="services.h">
+            <button class="tab" role="tab" id="t-drawing" aria-controls="p-drawing" aria-selected="true"><span data-i18n="s.drawing.n">İmalat resmi</span><small data-price="drawing"></small></button>
+            <button class="tab" role="tab" id="t-model3d" aria-controls="p-model3d" aria-selected="false" tabindex="-1"><span data-i18n="s.model3d.n">3D modelleme</span><small data-price="model3d"></small></button>
+            <button class="tab" role="tab" id="t-sheet" aria-controls="p-sheet" aria-selected="false" tabindex="-1"><span data-i18n="s.sheet.n">Sac metal açınım</span><small data-price="sheet"></small></button>
+            <button class="tab" role="tab" id="t-weld" aria-controls="p-weld" aria-selected="false" tabindex="-1"><span data-i18n="s.weld.n">Kaynaklı konstrüksiyon</span><small data-price="weld"></small></button>
+            <button class="tab" role="tab" id="t-fea" aria-controls="p-fea" aria-selected="false" tabindex="-1"><span data-i18n="s.fea.n">Mukavemet analizi (FEA)</span><small data-price="fea"></small></button>
+            <button class="tab" role="tab" id="t-reverse" aria-controls="p-reverse" aria-selected="false" tabindex="-1"><span data-i18n="s.reverse.n">Tersine mühendislik</span><small data-price="reverse"></small></button>
+          </div>
+
+          <div class="panel on" role="tabpanel" id="p-drawing" aria-labelledby="t-drawing">
+            <div>
+              <h3 data-i18n="s.drawing.t">İmalat resmi ve teknik resim</h3>
+              <p data-i18n="s.drawing.d">Atölyenin tereddütsüz okuyabileceği; ölçü, tolerans ve malzeme notları eksiksiz paftalar.</p>
+              <ul>
+                <li data-i18n="s.drawing.b1">Ölçülendirme, tolerans ve yüzey işaretleri</li>
+                <li data-i18n="s.drawing.b2">Kaynak sembolleri ve malzeme listesi (BOM)</li>
+                <li data-i18n="s.drawing.b3">Parça ve montaj resimleri, PDF ve DWG çıktısı</li>
+              </ul>
+              <div class="price-tag"><b data-price="drawing"></b><span data-unit="drawing"></span></div>
+            </div>
+            <svg class="art" viewBox="0 0 200 140" aria-hidden="true">
+              <rect x="40" y="34" width="120" height="66"/><circle cx="78" cy="67" r="14"/><circle cx="130" cy="67" r="9"/>
+              <line class="d" x1="40" y1="116" x2="160" y2="116"/><line class="d" x1="40" y1="108" x2="40" y2="122"/><line class="d" x1="160" y1="108" x2="160" y2="122"/>
+              <line class="d" x1="176" y1="34" x2="176" y2="100"/><line class="d" x1="170" y1="34" x2="182" y2="34"/><line class="d" x1="170" y1="100" x2="182" y2="100"/>
+              <text x="100" y="131" text-anchor="middle">120</text><text x="186" y="70" transform="rotate(90 186 70)" text-anchor="middle">66</text><text x="78" y="26" text-anchor="middle">Ø28 H7</text>
+            </svg>
+          </div>
+
+          <div class="panel" role="tabpanel" id="p-model3d" aria-labelledby="t-model3d" hidden>
+            <div>
+              <h3 data-i18n="s.model3d.t">3D katı modelleme ve montaj</h3>
+              <p data-i18n="s.model3d.d">Render için değil, imalat için kurulmuş parametrik modeller.</p>
+              <ul>
+                <li data-i18n="s.model3d.b1">Parametrik, sonradan revize edilebilir model</li>
+                <li data-i18n="s.model3d.b2">Montaj kurgusu ve çakışma kontrolü</li>
+                <li data-i18n="s.model3d.b3">STEP, SLDPRT ve STL çıktıları</li>
+              </ul>
+              <div class="price-tag"><b data-price="model3d"></b><span data-unit="model3d"></span></div>
+            </div>
+            <svg class="art" viewBox="0 0 200 140" aria-hidden="true">
+              <path d="M100 24l54 28v52l-54 28-54-28V52z"/><path d="M46 52l54 28 54-28M100 80v52"/>
+              <path class="d" d="M100 24v0" /><text x="100" y="14" text-anchor="middle">ISO</text>
+            </svg>
+          </div>
+
+          <div class="panel" role="tabpanel" id="p-sheet" aria-labelledby="t-sheet" hidden>
+            <div>
+              <h3 data-i18n="s.sheet.t">Sac metal tasarımı ve açınım</h3>
+              <p data-i18n="s.sheet.d">Abkantta tutan bükümler, lazer ve plazmada doğrudan kesilen DXF dosyaları.</p>
+              <ul>
+                <li data-i18n="s.sheet.b1">K-faktörü ve büküm payı hesabı</li>
+                <li data-i18n="s.sheet.b2">DXF açınım ve büküm hatları</li>
+                <li data-i18n="s.sheet.b3">Büküm sırası ve takım uygunluk kontrolü</li>
+              </ul>
+              <div class="price-tag"><b data-price="sheet"></b><span data-unit="sheet"></span></div>
+            </div>
+            <svg class="art" viewBox="0 0 200 140" aria-hidden="true">
+              <path d="M30 40h140v60H30z"/><path class="d" d="M70 40v60M130 40v60" stroke-dasharray="6 4"/>
+              <circle cx="50" cy="70" r="6"/><circle cx="150" cy="70" r="6"/>
+              <text x="70" y="32" text-anchor="middle">R3</text><text x="130" y="32" text-anchor="middle">R3</text><text x="100" y="118" text-anchor="middle">DXF · K=0,38</text>
+            </svg>
+          </div>
+
+          <div class="panel" role="tabpanel" id="p-weld" aria-labelledby="t-weld" hidden>
+            <div>
+              <h3 data-i18n="s.weld.t">Kaynaklı konstrüksiyon projelendirme</h3>
+              <p data-i18n="s.weld.d">Şasi, platform, korkuluk ve çelik yapılar için kesim listeli komple proje.</p>
+              <ul>
+                <li data-i18n="s.weld.b1">Profil ve sac kesim listesi</li>
+                <li data-i18n="s.weld.b2">Kaynak ağzı ve kaynak sembolleri</li>
+                <li data-i18n="s.weld.b3">Montaj sırası ve bağlantı detayları</li>
+              </ul>
+              <div class="price-tag"><b data-price="weld"></b><span data-unit="weld"></span></div>
+            </div>
+            <svg class="art" viewBox="0 0 200 140" aria-hidden="true">
+              <path d="M40 90h120v20H40z"/><path d="M96 90V40h18v50"/><path d="M96 90l-8-8M114 90l8-8" class="d"/>
+              <path class="d" d="M60 40h30l-8 18M60 40l14 0"/><text x="62" y="34">a5</text>
+              <text x="100" y="128" text-anchor="middle">S235JR</text>
+            </svg>
+          </div>
+
+          <div class="panel" role="tabpanel" id="p-fea" aria-labelledby="t-fea" hidden>
+            <div>
+              <h3 data-i18n="s.fea.t">Mukavemet analizi (FEA)</h3>
+              <p data-i18n="s.fea.d">Kırılır mı, eğilir mi? Üretmeden önce sonlu elemanlar yöntemiyle öğrenin.</p>
+              <ul>
+                <li data-i18n="s.fea.b1">Statik gerilme ve yer değiştirme analizi</li>
+                <li data-i18n="s.fea.b2">Emniyet katsayısı raporu</li>
+                <li data-i18n="s.fea.b3">Hafifletme ve iyileştirme önerileri</li>
+              </ul>
+              <div class="price-tag"><b data-price="fea"></b><span data-unit="fea"></span></div>
+            </div>
+            <svg class="art" viewBox="0 0 200 140" aria-hidden="true">
+              <defs><linearGradient id="fg" x1="0" x2="1"><stop offset="0" stop-color="#e5484d"/><stop offset=".35" stop-color="#f5a524"/><stop offset=".7" stop-color="#46c28a"/><stop offset="1" stop-color="#4c8dff"/></linearGradient></defs>
+              <rect x="30" y="56" width="140" height="28" fill="url(#fg)" fill-opacity=".75" stroke="none"/><rect x="30" y="56" width="140" height="28"/>
+              <path class="d" d="M100 20v30M92 42l8 9 8-9"/><path d="M30 84v18M170 84v18M22 102h16M162 102h16"/>
+              <text x="100" y="16" text-anchor="middle">F</text><text x="100" y="128" text-anchor="middle">σ max · FS = 2,4</text>
+            </svg>
+          </div>
+
+          <div class="panel" role="tabpanel" id="p-reverse" aria-labelledby="t-reverse" hidden>
+            <div>
+              <h3 data-i18n="s.reverse.t">Tersine mühendislik</h3>
+              <p data-i18n="s.reverse.d">Numuneden, fotoğraftan veya ölçüden çalışan 3D model ve imalat resmi.</p>
+              <ul>
+                <li data-i18n="s.reverse.b1">Ölçü alma ve geometri çıkarımı</li>
+                <li data-i18n="s.reverse.b2">Eksik veya eski parçanın yeniden modellenmesi</li>
+                <li data-i18n="s.reverse.b3">Üretime hazır dosya paketi</li>
+              </ul>
+              <div class="price-tag"><b data-price="reverse"></b><span data-unit="reverse"></span></div>
+            </div>
+            <svg class="art" viewBox="0 0 200 140" aria-hidden="true">
+              <g fill="#c9ced6" stroke="none"><circle cx="40" cy="96" r="2"/><circle cx="58" cy="82" r="2"/><circle cx="76" cy="70" r="2"/><circle cx="96" cy="62" r="2"/><circle cx="118" cy="60" r="2"/><circle cx="140" cy="66" r="2"/><circle cx="158" cy="80" r="2"/><circle cx="50" cy="104" r="2"/><circle cx="104" cy="74" r="2"/><circle cx="130" cy="82" r="2"/><circle cx="70" cy="90" r="2"/></g>
+              <path class="d" d="M36 98C70 60 130 50 162 84" stroke-dasharray="5 4"/><text x="100" y="124" text-anchor="middle">Scan → CAD</text>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= NEDEN ================= -->
+    <section class="section" id="why">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="kicker" data-i18n="why.k">Neden MeshCAD</div>
+          <h2 data-i18n="why.h">Herkes çizim satıyor. Biz üretilebilirlik satıyoruz.</h2>
+          <p data-i18n="why.p">Bir çizimin doğru olması yetmez; atölyede üretilebilir olması gerekir. Kesilebilir mi, bükülebilir mi, o kaynak ağzına torç girer mi?</p>
+        </div>
+        <div class="why">
+          <article>
+            <svg viewBox="0 0 34 34" aria-hidden="true"><path d="M5 17l8 8L29 8"/><circle cx="17" cy="17" r="14"/></svg>
+            <h3 data-i18n="why.1t">Üretim gözüyle kontrol</h3>
+            <p data-i18n="why.1d">Her çizim teslimden önce "bu tezgâhta kesilir mi, bu büküm abkantta yapılır mı" soruları ile gözden geçirilir.</p>
+          </article>
+          <article>
+            <svg viewBox="0 0 34 34" aria-hidden="true"><circle cx="11" cy="12" r="4"/><circle cx="23" cy="12" r="4"/><path d="M3 28c0-5 4-8 8-8s8 3 8 8M17 28c0-3 2.5-5.5 6-5.5S29 25 31 28"/></svg>
+            <h3 data-i18n="why.2t">Dört kişilik ekip, tek muhatap</h3>
+            <p data-i18n="why.2d">İş yükü ekipte paylaşılır, siz tek bir kişiyle yazışırsınız. Büyük projeler paralel ilerler.</p>
+          </article>
+          <article>
+            <svg viewBox="0 0 34 34" aria-hidden="true"><rect x="4" y="6" width="26" height="22"/><path d="M4 13h26M11 6v22M4 20h26"/></svg>
+            <h3 data-i18n="why.3t">Net kapsam, açık fiyat</h3>
+            <p data-i18n="why.3d">Fiyat aralıklarını sitede görürsünüz. Teklifte kapsam, süre ve tutar yazılı gelir; sürpriz kalem çıkmaz.</p>
+          </article>
+          <article>
+            <svg viewBox="0 0 34 34" aria-hidden="true"><path d="M8 4h13l7 7v19H8z"/><path d="M21 4v7h7M13 18h10M13 23h10"/></svg>
+            <h3 data-i18n="why.4t">Dosyalar sizin</h3>
+            <p data-i18n="why.4d">Kaynak model dahil tüm dosyalar teslim edilir. Başka bir ekiple devam etmek istediğinizde elinizde çalışan dosya olur.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SÜREÇ ================= -->
+    <section class="section" id="process">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="kicker" data-i18n="process.k">Süreç</div>
+          <h2 data-i18n="process.h">Nasıl çalışıyoruz?</h2>
+          <p data-i18n="process.p">Beş adım. Her adımda ne olacağını ve ne kadar süreceğini önceden bilirsiniz.</p>
+        </div>
+        <ol class="steps" style="margin:0;padding:0;list-style:none">
+          <li class="step"><h3 data-i18n="p1.t">Projeyi anlatın</h3><p data-i18n="p1.d">Fotoğraf, eskiz, eski çizim ya da numune gönderin. Telefonla çekilmiş bir kroki bile yeterli.</p><em data-i18n="p1.m">Aynı gün</em></li>
+          <li class="step"><h3 data-i18n="p2.t">Teklifi alın</h3><p data-i18n="p2.d">Kapsam, teslim tarihi ve net fiyat yazılı olarak gelir.</p><em data-i18n="p2.m">8–24 saat içinde</em></li>
+          <li class="step"><h3 data-i18n="p3.t">Modelleme ve çizim</h3><p data-i18n="p3.d">Parametrik model kurulur, imalat resmi çıkarılır. Tolerans ve malzeme notları üretim yöntemine göre yazılır.</p><em data-i18n="p3.m">Projeye göre</em></li>
+          <li class="step"><h3 data-i18n="p4.t">Üretilebilirlik kontrolü</h3><p data-i18n="p4.d">Çizim size gelmeden önce imalat gözüyle denetlenir.</p><em data-i18n="p4.m">Her projede</em></li>
+          <li class="step"><h3 data-i18n="p5.t">Teslim ve revizyon</h3><p data-i18n="p5.d">Tüm formatlar tek pakette teslim edilir. Revizyon kapsamı teklifte belirtilir.</p><em data-i18n="p5.m">Teklife göre</em></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ================= FİYATLAR ================= -->
+    <section class="section" id="pricing">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="kicker" data-i18n="pricing.k">Fiyatlar</div>
+          <h2 data-i18n="pricing.h">Fiyatı sormadan öğrenin.</h2>
+          <p data-i18n="pricing.p">Başlangıç fiyatlarını yayınlıyoruz. Hesaplayıcıyla projenizin yaklaşık aralığını bizimle konuşmadan görün.</p>
+        </div>
+        <div class="pricing">
+          <div class="box">
+            <table>
+              <thead><tr><th data-i18n="tbl.service">Hizmet</th><th data-i18n="tbl.unit">Birim</th><th data-i18n="tbl.from">Başlangıç</th></tr></thead>
+              <tbody id="priceRows"></tbody>
+            </table>
+            <p class="note" data-i18n="tbl.note">Fiyatlar KDV hariç başlangıç değerleridir. Kesin tutar, parçanın karmaşıklığına göre teklifte belirlenir.</p>
+          </div>
+
+          <div class="box calc">
+            <h3 data-i18n="calc.t">Fiyat hesaplayıcı</h3>
+            <div class="field">
+              <label for="cService" data-i18n="calc.service">Hizmet</label>
+              <select id="cService"></select>
+            </div>
+            <fieldset class="field">
+              <legend data-i18n="calc.level">Karmaşıklık</legend>
+              <div class="seg">
+                <label><input type="radio" name="lvl" value="1" checked><span data-i18n="calc.l1">Basit</span></label>
+                <label><input type="radio" name="lvl" value="1.8"><span data-i18n="calc.l2">Orta</span></label>
+                <label><input type="radio" name="lvl" value="3"><span data-i18n="calc.l3">Karmaşık</span></label>
+              </div>
+            </fieldset>
+            <div class="field">
+              <label for="cQty" data-i18n="calc.qty">Adet</label>
+              <input id="cQty" type="number" min="1" max="500" value="1" inputmode="numeric">
+            </div>
+            <div class="result" aria-live="polite">
+              <small data-i18n="calc.est">Tahmini aralık (KDV hariç)</small>
+              <strong id="cOut">—</strong>
+              <small data-i18n="calc.hint">Bu bir ön tahmindir; kesin fiyat teklifte yazılır.</small>
+              <button class="btn btn-primary" id="cQuote" type="button" data-i18n="calc.cta">Bu tahminle teklif iste</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TESLİM ================= -->
+    <section class="section" id="deliverables">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="kicker" data-i18n="del.k">Teslimat</div>
+          <h2 data-i18n="del.h">Her projede teslim edilen dosyalar</h2>
+          <p data-i18n="del.p">Atölyeye, imalatçıya ve arşive uygun formatlar tek pakette gelir.</p>
+        </div>
+        <ul class="formats">
+          <li><b>SLDPRT / SLDASM</b><span data-i18n="del.1">Kaynak model, sonradan revize edilebilir</span><em data-i18n="del.in">Dahil</em></li>
+          <li><b>STEP</b><span data-i18n="del.2">İmalatçıya gönderim için evrensel format</span><em data-i18n="del.in">Dahil</em></li>
+          <li><b>PDF</b><span data-i18n="del.3">Onay, arşiv ve atölye çıktısı</span><em data-i18n="del.in">Dahil</em></li>
+          <li><b>DXF</b><span data-i18n="del.4">Lazer, plazma kesim ve abkant</span><em data-i18n="del.cut">Kesim ve büküm işlerinde</em></li>
+          <li><b>DWG</b><span data-i18n="del.5">AutoCAD uyumluluğu</span><em data-i18n="del.req">Talep halinde</em></li>
+          <li><b>STL</b><span data-i18n="del.6">3D baskı ve prototip</span><em data-i18n="del.req">Talep halinde</em></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================= SSS ================= -->
+    <section class="section" id="faq">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="kicker" data-i18n="faq.k">SSS</div>
+          <h2 data-i18n="faq.h">Sık sorulan sorular</h2>
+        </div>
+        <div class="faq">
+          <details><summary data-i18n="q1">Teklif ne kadar sürede gelir?</summary><p data-i18n="a1">Genellikle 8–24 saat içinde. Proje karmaşıksa kapsamı netleştirmek için ek sorular sorabiliriz.</p></details>
+          <details><summary data-i18n="q2">Hangi dosyaları göndermeliyim?</summary><p data-i18n="a2">Elinizde ne varsa: fotoğraf, el çizimi, eski çizim, STEP veya DWG dosyası, numune ölçüleri. Telefonla çekilmiş bir kroki bile başlangıç için yeterlidir.</p></details>
+          <details><summary data-i18n="q3">Yurt dışından çalışabilir miyiz?</summary><p data-i18n="a3">Evet. Tamamen uzaktan çalışıyoruz ve Türkçe ile İngilizce iletişim kuruyoruz.</p></details>
+          <details><summary data-i18n="q4">Revizyon hakkı var mı?</summary><p data-i18n="a4">Revizyon kapsamı teklifte yazılır. Kapsam dışına çıkan bir değişiklik olursa işe başlamadan önce size sorulur.</p></details>
+          <details><summary data-i18n="q5">Projelerim gizli kalır mı?</summary><p data-i18n="a5">Projeleriniz üçüncü kişilerle paylaşılmaz. Talep ederseniz gizlilik sözleşmesi (NDA) imzalarız.</p></details>
+          <details><summary data-i18n="q6">Ödeme nasıl yapılıyor?</summary><p data-i18n="a6">Ödeme planı, teklifle birlikte yazılı olarak paylaşılır.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= İLETİŞİM ================= -->
+    <section class="section" id="contact">
+      <div class="wrap contact">
+        <div class="contact-info">
+          <h2 data-i18n="c.h">Elinizde ne varsa gönderin.</h2>
+          <p data-i18n="c.p">Fotoğraf, eskiz, eski çizim, numune... Ne olduğunu anlamak bizim işimiz. 8–24 saat içinde kapsam, süre ve net fiyat gelir.</p>
+          <div class="channels">
+            <a href="https://wa.me/905466624411" target="_blank" rel="noopener"><span data-i18n="c.wa">WhatsApp</span><b>+90 546 662 44 11</b></a>
+            <a href="tel:+905466624411"><span data-i18n="c.tel">Telefon</span><b>+90 546 662 44 11</b></a>
+            <a href="mailto:meshcad.engineering@gmail.com"><span data-i18n="c.mail">E-posta</span><b>meshcad.engineering@gmail.com</b></a>
+            <a href="https://www.instagram.com/meshcad_engineering" target="_blank" rel="noopener"><span>Instagram</span><b>@meshcad_engineering</b></a>
+            <div><span data-i18n="c.region">Bölge</span><b data-i18n="c.regionv">Uzaktan çalışma, dünya geneli</b></div>
+          </div>
+        </div>
+
+        <form class="box form" id="quoteForm" novalidate>
+          <div class="row2">
+            <div class="field"><label for="fName" data-i18n="f.name">Ad soyad</label><input id="fName" name="name" type="text" autocomplete="name" required></div>
+            <div class="field"><label for="fContact" data-i18n="f.contact">E-posta veya telefon</label><input id="fContact" name="contact" type="text" autocomplete="email" required></div>
+          </div>
+          <div class="field">
+            <label for="fService" data-i18n="f.service">İhtiyacınız olan hizmet</label>
+            <select id="fService" name="service"></select>
+          </div>
+          <div class="field"><label for="fMsg" data-i18n="f.msg">Projeniz</label><textarea id="fMsg" name="message" required data-i18n-ph="f.ph" placeholder="Ne üretilecek? Malzeme, adet, istenen teslim süresi..."></textarea></div>
+          <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <button class="btn btn-primary" type="submit" data-i18n="f.send">Teklif iste</button>
+          <p class="form-status" id="formStatus" role="status"></p>
+          <p class="form-hint" data-i18n="f.hint">Dosya eklemek için gönderdikten sonra e-posta veya WhatsApp üzerinden iletebilirsiniz.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <img src="assets/logo-full.png" alt="MeshCAD Engineering" width="220" height="48">
+          <p data-i18n="foot.p">İmalat resmi, 3D modelleme, sac metal açınım, kaynaklı konstrüksiyon ve mukavemet analizi. Dört kişilik makine mühendisliği ekibi.</p>
+        </div>
+        <div>
+          <h4 data-i18n="foot.s">Hizmetler</h4>
+          <ul>
+            <li><a href="#services" data-i18n="s.drawing.n">İmalat resmi</a></li>
+            <li><a href="#services" data-i18n="s.model3d.n">3D modelleme</a></li>
+            <li><a href="#services" data-i18n="s.sheet.n">Sac metal açınım</a></li>
+            <li><a href="#services" data-i18n="s.weld.n">Kaynaklı konstrüksiyon</a></li>
+            <li><a href="#services" data-i18n="s.fea.n">Mukavemet analizi (FEA)</a></li>
+            <li><a href="#services" data-i18n="s.reverse.n">Tersine mühendislik</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 data-i18n="foot.c">İletişim</h4>
+          <ul>
+            <li><a href="tel:+905466624411">+90 546 662 44 11</a></li>
+            <li><a href="mailto:meshcad.engineering@gmail.com">meshcad.engineering@gmail.com</a></li>
+            <li><a href="https://www.instagram.com/meshcad_engineering" target="_blank" rel="noopener">Instagram</a></li>
+            <li><a href="#pricing" data-i18n="nav.pricing">Fiyatlar</a></li>
+            <li><a href="#faq" data-i18n="nav.faq">SSS</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="copy"><span>© <span id="year">2026</span> MeshCAD Engineering. <span data-i18n="foot.r">Tüm hakları saklıdır.</span></span><span>meshcadengineering.com</span></div>
+    </div>
+  </footer>
+
+  <a class="wa-float" href="https://wa.me/905466624411" target="_blank" rel="noopener" aria-label="WhatsApp">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16.04 3C9.4 3 4.01 8.38 4.01 15.02c0 2.12.55 4.19 1.6 6.01L4 29l8.17-1.57a12 12 0 0 0 3.87.64h.01C22.68 28.07 28 22.69 28 16.05 28 9.4 22.68 3 16.04 3Zm5.45 14.62c-.3-.15-1.77-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.27-.47-2.42-1.5-.9-.8-1.5-1.78-1.67-2.08-.17-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.7.63.71.23 1.36.2 1.88.12.57-.09 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35Z"/></svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
