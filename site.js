@@ -16,8 +16,8 @@
       sv_k: "Hizmetler", sv_h: "Atölyeye giden her dosya burada hazırlanır.", sv_p: "Her hizmetin başlangıç fiyatı açık. Bir kutuya tıklayın, kapsamını ve kademelerini görün.",
       why_k: "Neden MeshCAD", why_h: "Çizimi değil, üretimi düşünürüz.", why_p: "Doğru görünen bir çizim yetmez; atölyede kesilip bükülüp kaynaklanabilmesi gerekir.",
       flow_k: "Çalışma biçimi", flow_h: "Projeniz nasıl ilerler?", flow_p: "Beş adım. Her adımda ne olacağı ve ne kadar süreceği baştan belli.",
-      pr_k: "Fiyat", pr_h: "Fiyatı öğrenmek için görüşme gerekmez.", pr_p: "Başlangıç fiyatlarını ve kademe aralıklarını açık yayınlıyoruz. Hesaplayıcıyla projenizin yaklaşık tutarını hemen görün.", pr_b1: "Fiyat tablosu", pr_b2: "Hızlı tahmin",
-      cta_h: "Elinizde ne varsa gönderin.", cta_p: "Fotoğraf, eskiz, eski çizim, numune... Ne olduğunu anlamak bizim işimiz. {t} içinde kapsam, süre ve net fiyat gelir.", cta_b: "Teklif iste",
+      pr_k: "Fiyat", pr_h: "Görüşme öncesinde işinize göre tahmini fiyatları görüntüleyebilirsiniz.", pr_p: "Başlangıç fiyatlarını ve kademe aralıklarını açık yayınlıyoruz. Hesaplayıcıyla projenizin yaklaşık tutarını hemen görün.", pr_b1: "Fiyat tablosu", pr_b2: "Hızlı tahmin",
+      cta_h: "Elinizdeki verileri gönderiniz.", cta_p: "Fotoğraf, eskiz, eski çizim, numune... Ne olduğunu anlamak bizim işimiz. {t} içinde kapsam, süre ve net fiyat gelir.", cta_b: "Teklif iste",
       sv_h1: "Hizmetler", sv_sub: "Çizimden analize, atölyeye giden her dosya", sv_lead: "Bir hizmeti seçin; kapsamını, kademelerini ve fiyatlarını yanında görün.",
       th_tier: "Kademe", th_scope: "Kapsam", th_std: "Standart", th_pri: "Öncelikli", th_service: "Hizmet", th_unit: "Birim", th_from: "Başlangıç",
       sv_from: "başlangıç", get_quote: "Teklif iste", calc: "Hesapla",
@@ -41,7 +41,7 @@
       nt_h1: "Atölye notları", nt_sub: "Atölyede işe yarayan kısa mühendislik notları", nt_lead: "Hangi tolerans tezgâhta tutturulur, hangi büküm abkantta yapılır, hangi kaynak ağzına torç girer: kısa ve uygulamaya dönük notlar.", nt_empty: "Notlar yakında yayınlanacak.",
       pj_h1: "Projeler", pj_sub: "Tamamlanan çalışmalar", pj_lead: "Ekibimizin hazırladığı çizim ve tasarım projelerinden seçmeler.", pj_empty: "Projeler yakında yayınlanacak.", pj_size: "Gabari", pj_parts: "Parça", pj_mat: "Malzeme", pj_sw: "Yazılım",
       ab_h1: "Ekibimiz", ab_team_k: "Ekip", ab_team_h: "Çizimin arkasındaki ekip", ab_areas_h: "Çalıştığımız alanlar",
-      ct_h1: "İletişim", ct_sub: "Elinizde ne varsa gönderin", ct_lead: "Fotoğraf, eskiz, eski çizim ya da numune. Ne olduğunu anlamak bizim işimiz.",
+      ct_h1: "İletişim", ct_sub: "Elinizdeki verileri gönderiniz", ct_lead: "Fotoğraf, eskiz, eski çizim ya da numune. Ne olduğunu anlamak bizim işimiz.",
       c_wa: "WhatsApp", c_tel: "Telefon", c_mail: "E-posta", c_reg: "Bölge",
       f_name: "Ad soyad", f_contact: "E-posta veya telefon", f_service: "İhtiyacınız olan hizmet", f_msg: "Projeniz", f_ph: "Ne üretilecek? Malzeme, adet, istenen teslim süresi...", f_send: "Teklif iste", f_other: "Diğer / emin değilim",
       f_hint: "Dosya eklemek için gönderdikten sonra e-posta veya WhatsApp üzerinden iletebilirsiniz.", f_req: "Lütfen ad, iletişim bilgisi ve proje alanlarını doldurun.", f_sending: "Gönderiliyor...", f_ok: "Mesajınız alındı. En geç 24 saat içinde dönüş yapacağız.", f_err: "Gönderilemedi. Lütfen WhatsApp veya e-posta ile ulaşın.", f_mail: "E-posta uygulamanız açılıyor. Göndermeyi tamamlayın.",
@@ -55,7 +55,7 @@
       sv_k: "Services", sv_h: "Every file that goes to the workshop is prepared here.", sv_p: "Each service has an open starting price. Click a card to see its scope and tiers.",
       why_k: "Why MeshCAD", why_h: "We think about manufacturing, not just the drawing.", why_p: "A drawing that looks right is not enough; it has to be cut, bent and welded in the workshop.",
       flow_k: "How we work", flow_h: "How does your project move?", flow_p: "Five steps. At each one you know what happens next and how long it takes.",
-      pr_k: "Pricing", pr_h: "You do not need a call to learn the price.", pr_p: "We publish starting prices and tier ranges. Use the calculator to see the approximate amount of your project right away.", pr_b1: "Price table", pr_b2: "Quick estimate",
+      pr_k: "Pricing", pr_h: "See estimated prices for your job before we talk.", pr_p: "We publish starting prices and tier ranges. Use the calculator to see the approximate amount of your project right away.", pr_b1: "Price table", pr_b2: "Quick estimate",
       cta_h: "Send whatever you have.", cta_p: "Photos, sketches, old drawings, a sample... Understanding it is our job. Scope, timing and a clear price arrive within {t}.", cta_b: "Request a quote",
       sv_h1: "Services", sv_sub: "From drawing to analysis, every file that goes to the workshop", sv_lead: "Pick a service; see its scope, tiers and prices side by side.",
       th_tier: "Tier", th_scope: "Scope", th_std: "Standard", th_pri: "Priority", th_service: "Service", th_unit: "Unit", th_from: "Starting at",
@@ -162,7 +162,6 @@
   function pIndex() {
     const sayi = IC("sayi"), alan = IC("alan"), neden = IC("neden"), surec = IC("surec");
     return `<section class="hero"><div class="wrap hg"><div>
-        ${g("durum") ? `<span class="chip"><i></i>${esc(g("durum"))}</span>` : ""}
         <h1>${esc(g("hero_baslik"))}</h1><h2>${esc(g("hero_alt"))}</h2><p class="lead">${esc(g("hero_metin"))}</p>
         <div class="hero-cta"><a class="btn btn-primary" href="iletisim.html#form">${esc(g("cta") || "Teklif Al")}</a><a class="btn btn-ghost" href="hizmetler.html">${esc(t("see_svc"))}</a></div></div>
       ${blueprint()}</div>
