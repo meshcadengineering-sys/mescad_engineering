@@ -16,7 +16,7 @@
       sv_k: "Hizmetler", sv_h: "Atölyeye giden her dosya burada hazırlanır.", sv_p: "Her hizmetin başlangıç fiyatı açık. Bir kutuya tıklayın, kapsamını ve kademelerini görün.",
       why_k: "Neden MeshCAD", why_h: "Çizimi değil, üretimi düşünürüz.", why_p: "Doğru görünen bir çizim yetmez; atölyede kesilip bükülüp kaynaklanabilmesi gerekir.",
       flow_k: "Çalışma biçimi", flow_h: "Projeniz nasıl ilerler?", flow_p: "Beş adım. Her adımda ne olacağı ve ne kadar süreceği baştan belli.",
-      pr_k: "Fiyat", pr_h: "Görüşme öncesinde işinize göre tahmini fiyatları görüntüleyebilirsiniz.", pr_p: "Başlangıç fiyatlarını ve kademe aralıklarını açık yayınlıyoruz. Hesaplayıcıyla projenizin yaklaşık tutarını hemen görün.", pr_b1: "Fiyat tablosu", pr_b2: "Hızlı tahmin",
+      pr_k: "Fiyat", pr_h: "Görüşme öncesinde işinize göre tahmini fiyatları görüntüleyin.", pr_p: "Başlangıç fiyatlarını ve kademe aralıklarını açık yayınlıyoruz. Hesaplayıcıyla projenizin yaklaşık tutarını hemen görün.", pr_b1: "Fiyat tablosu", pr_b2: "Hızlı tahmin",
       cta_h: "Elinizdeki verileri gönderiniz.", cta_p: "Fotoğraf, eskiz, eski çizim, numune... Ne olduğunu anlamak bizim işimiz. {t} içinde kapsam, süre ve net fiyat gelir.", cta_b: "Teklif iste",
       sv_h1: "Hizmetler", sv_sub: "Çizimden analize, atölyeye giden her dosya", sv_lead: "Bir hizmeti seçin; kapsamını, kademelerini ve fiyatlarını yanında görün.",
       th_tier: "Kademe", th_scope: "Kapsam", th_std: "Standart", th_pri: "Öncelikli", th_service: "Hizmet", th_unit: "Birim", th_from: "Başlangıç",
