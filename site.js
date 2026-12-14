@@ -7,11 +7,9 @@
   let lang = "tr";
   try { lang = localStorage.getItem("meshcad-lang") || ((navigator.language || "tr").toLowerCase().startsWith("tr") ? "tr" : "en"); } catch (e) {}
 
-  /* Fiyat yapılandırıcı durumu */
   const Q = { svc: "IR-01", inp: "cad2d", tierIdx: 0, qty: 1, delivIdx: 0, nda: true, fmtPack: false, report: false, extraRev: false };
   let bendMode = "L";
 
-  /* 23 Endüstriyel Çelik ve Metal Malzeme (g/cm3) */
   const MAT_GROUPS = [
     {
       g: { tr: "Yapı ve Genel Çelikler", en: "Structural & Mild Steels" },
@@ -58,7 +56,6 @@
     }
   ];
 
-  /* Sac Büküm Malzeme Önayarı (K-faktörü ve Çekme Dayanımı Rm MPa) */
   const BEND_MATS = [
     { id: "st37", k: 0.40, rm: 400, name: { tr: "St37 / DKP Sac (S235JR) · K=0.40 · Rm=400 MPa", en: "St37 / Mild Steel (S235JR) · K=0.40 · Rm=400 MPa" } },
     { id: "st52", k: 0.42, rm: 520, name: { tr: "St52 (S355JR) · K=0.42 · Rm=520 MPa", en: "St52 (S355JR) · K=0.42 · Rm=520 MPa" } },
@@ -248,7 +245,6 @@
     }
   }
 
-  /* ---------- Ortak Bileşenler ---------- */
   function header() {
     return `<header class="nav"><div class="wrap">
       <a class="brand" href="index.html" aria-label="${esc(g("firma_adi"))}"><img src="assets/logo-full.png" alt="${esc(g("firma_adi"))}" width="184" height="40"></a>
@@ -294,7 +290,6 @@
       <figcaption class="cap"><span>${esc(t("bp_cap1"))}</span><span>${esc(t("bp_cap2"))}</span></figcaption></figure>`;
   }
 
-  /* ---------- 1. ANA SAYFA ---------- */
   function pIndex() {
     const sayi = IC("sayi"), guven = IC("guven"), alan = IC("alan"), neden = IC("neden"), dfm = IC("dfm"), surec = IC("surec");
     return `<section class="hero"><div class="wrap hg"><div>
@@ -316,7 +311,6 @@
     ${band()}`;
   }
 
-  /* ---------- 2. HİZMETLER ---------- */
   function pHizmetler() {
     const dosya = IC("dosya"), no = IC("yapmadik"), dfm = IC("dfm");
     const explorer = svcs.length ? `<div class="explorer"><div class="tabs glass" role="tablist" aria-label="${esc(t("sv_h1"))}">${svcs.map((s, i) => `<button role="tab" data-k="${esc(s.kod)}" aria-selected="${i === 0}">${esc(L(s.ad))}<small>${priceOf(s)}</small></button>`).join("")}</div>
@@ -329,7 +323,6 @@
       (no.length ? `<section class="sec"><div class="wrap">${sech(t("no_k"), t("no_h"), t("no_p"))}<div class="nots">${no.map(x => `<article class="glass"><h3>${esc(L(x.baslik))}</h3><p>${esc(L(x.acik))}</p></article>`).join("")}</div></div></section>` : "") + band();
   }
 
-  /* ---------- 3. FİYAT HESAPLAYICI (v4) ---------- */
   function pFiyatlar() {
     try {
       const savedSvc = sessionStorage.getItem("meshcad-svc");
@@ -399,7 +392,6 @@
       ${band()}`;
   }
 
-  /* ---------- 4. MÜHENDİSLİK HESAPLAYICILARI (Yalnızca Sac Büküm + Ağırlık) ---------- */
   function pAraclar() {
     const opt = (v, txt) => `<option value="${esc(v)}">${esc(txt)}</option>`;
     const fld = (id, lbl, val, extra) => `<div class="fld"><label for="${id}">${esc(lbl)}</label><input id="${id}" type="number" inputmode="decimal" step="any" value="${val}" ${extra || ""}></div>`;
@@ -409,8 +401,6 @@
         <button role="tab" data-tool="sac" aria-selected="true">${esc(t("tab2"))}</button>
         <button role="tab" data-tool="agirlik" aria-selected="false">${esc(t("tab3"))}</button>
       </div>
-
-      <!-- SAC BÜKÜM & ABKANT -->
       <div class="tool glass" id="tool-sac">
         <div class="info">
           <h3>${esc(t("tab2"))}</h3>
@@ -452,8 +442,6 @@
           </div>
         </div>
       </div>
-
-      <!-- AĞIRLIK & MALZEME -->
       <div class="tool glass" id="tool-agirlik" hidden>
         <div class="info">
           <h3>${esc(t("tab3"))}</h3>
@@ -510,7 +498,6 @@
       (D.sss.some(x => x.grup === "Genel") ? `<section class="sec" id="sss"><div class="wrap split">${sech(t("faq_k"), t("faq_gen_h"))}${faq("Genel")}</div></section>` : "") + band();
   }
 
-  /* ---------- 5. İLETİŞİM (Düzeltilmiş E-posta + Gmail/Outlook + NDA) ---------- */
   function pIletisim() {
     const ig = safeUrl(g("instagram")), li = safeUrl(g("linkedin"));
     const rows = [[t("c_wa"), g("telefon"), wa()], [t("c_tel"), g("telefon"), "tel:+" + digits()], [t("c_mail"), g("eposta"), "mailto:" + g("eposta")]];
@@ -544,7 +531,6 @@
     </div></section>`;
   }
 
-  /* ---------- ETKİLEŞİMLER ---------- */
   function meshBg() {
     const cv = $("#mesh"); if (!cv) return;
     const ctx = cv.getContext("2d"), reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -599,7 +585,6 @@
 
   function volRatio(i) { const h = D.hacim.find(x => i >= x.bas && i <= x.bit); return h ? h.oran : 1; }
 
-  /* Fiyat Hesaplayıcı Etkileşimi */
   function bindQuoteCalculator() {
     const qSvcs = $("#q_svcs"); if (!qSvcs) return;
     const qInps = $("#q_inps"), qInpNote = $("#q_inp_note"), qTiers = $("#q_tiers");
@@ -618,13 +603,11 @@
       if (Q.tierIdx >= tiers.length) Q.tierIdx = 0;
       const tier = tiers[Q.tierIdx];
 
-      /* Hizmet kartları (kod YOK!) */
       qSvcs.innerHTML = svcs.map(s => `<button type="button" class="opt-card" data-qsvc="${esc(s.kod)}" aria-pressed="${s.kod === Q.svc}">
         <b>${esc(L(s.ad))}</b><span>${esc(L(s.ne))}</span><span class="badge">${priceOf(s)} / ${esc(L(s.birim))}</span>
       </button>`).join("");
       $$("[data-qsvc]", qSvcs).forEach(b => b.addEventListener("click", () => { Q.svc = b.dataset.qsvc; Q.tierIdx = 0; renderCalc(); }));
 
-      /* Veri türü kartları (3D modelleme & tersine mühendislikte Hazır 3D CAD gizli) */
       qInps.innerHTML = allowedInps.map(x => `<button type="button" class="opt-card" data-qinp="${esc(x.id)}" aria-pressed="${x.id === Q.inp}">
         <b>${esc(L(x.ad))}</b><span>${esc(L(x.uzanti))}</span>
         <span class="badge${x.carpan < 1 ? " badge-ok" : ""}">${esc(L(x.etiket))}</span>
@@ -632,13 +615,11 @@
       if (qInpNote) qInpNote.hidden = !excluded;
       $$("[data-qinp]", qInps).forEach(b => b.addEventListener("click", () => { Q.inp = b.dataset.qinp; renderCalc(); }));
 
-      /* Kademeler */
       qTiers.innerHTML = tiers.map((x, idx) => `<button type="button" class="opt-card" data-qtier="${idx}" aria-pressed="${idx === Q.tierIdx}">
         <b>${esc(L(x.kademe))}</b><span>${esc(L(x.kriter))}</span><span class="badge">${range(x.min, x.max)}</span>
       </button>`).join("");
       $$("[data-qtier]", qTiers).forEach(b => b.addEventListener("click", () => { Q.tierIdx = +b.dataset.qtier; renderCalc(); }));
 
-      /* Hesaplama */
       const qty = Math.max(1, Math.min(500, parseInt(Q.qty, 10) || 1));
       const deliv = D.teslim[Q.delivIdx] || { ad: { tr: "Standart", en: "Standard" }, oran: 0 };
       let baseMin = 0, baseMax = 0, rawMin = tier.min * qty, rawMax = tier.max * qty;
@@ -705,7 +686,6 @@
     renderCalc();
   }
 
-  /* Mühendislik Hesaplayıcıları */
   function bindTools() {
     const tabs = $$(".ttabs button"); if (!tabs.length) return;
     const pick = k => {
@@ -716,7 +696,6 @@
     tabs.forEach(b => b.addEventListener("click", () => { pick(b.dataset.tool); history.replaceState(null, "", "#" + b.dataset.tool); }));
     pick(location.hash.slice(1));
 
-    /* --- 1. Sac Büküm & Abkant --- */
     const bFlanges = $("#b_flanges"), bSvgBox = $("#b_svg_box"), bMat = $("#b_mat");
     const num = id => parseFloat((($("#" + id) || {}).value || "0").toString().replace(",", ".")) || 0;
 
@@ -770,7 +749,6 @@
         flat = s - n * bd;
       }
 
-      /* Hava bükümü abkant tonajı: F(kN) = 1.42 * Rm * L(m) * T^2 / V  -> Ton = kN / 9.81 */
       const forceKn = (1.42 * matObj.rm * (L_ / 1000) * T_ * T_) / V;
       const ton = forceKn / 9.80665;
       const vRec = T_ <= 3 ? Math.max(6, Math.round(T_ * 8)) : Math.round(T_ * 10);
@@ -812,7 +790,6 @@
     ["b_R", "b_A", "b_K", "b_L", "b_V"].forEach(id => $("#" + id).addEventListener("input", calcBend));
     renderBendInputs();
 
-    /* --- 2. Ağırlık & Malzeme --- */
     const wf = $("#w_f"), ws = $("#w_s"), wm = $("#w_m");
     const inpW = (id, l, val) => `<div class="fld"><label for="${id}">${esc(t(l))}</label><input id="${id}" type="number" inputmode="decimal" step="any" min="0" value="${val}"></div>`;
 
@@ -888,7 +865,6 @@
     renderWeightShape();
   }
 
-  /* İletişim Formu (Düzeltilmiş E-posta + Gmail/Outlook + Kopyala + WhatsApp) */
   function bindForm() {
     const f = $("#form"); if (!f) return;
     const fSvc = f.elements.service, fInp = f.elements.inputType, fNda = f.elements.nda;
@@ -948,7 +924,6 @@
         setTimeout(() => { cpBtn.textContent = t("m_copy"); }, 1800);
       });
 
-      /* Varsayılan e-posta uygulamasını güvenli şekilde tetikle */
       try {
         const a = document.createElement("a");
         a.href = mailtoUrl;
@@ -1008,7 +983,6 @@
     });
   }
 
-  /* ---------- SAYFA YÜKLEME ---------- */
   const RENDER = { index: pIndex, hizmetler: pHizmetler, fiyatlar: pFiyatlar, araclar: pAraclar, notlar: pNotlar, projeler: pProjeler, hakkimizda: pHakkimizda, iletisim: pIletisim };
   const TITLE = { hizmetler: "nav_hizmetler", fiyatlar: "nav_fiyatlar", araclar: "nav_araclar", notlar: "nav_notlar", projeler: "nav_projeler", hakkimizda: "nav_hakkimizda", iletisim: "nav_iletisim" };
 

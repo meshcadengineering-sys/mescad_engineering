@@ -8,19 +8,14 @@
   "theme_color": "#05070a",
   "icons": [
     {
-      "src": "assets/favicon.png",
-      "sizes": "192x192",
+      "src": "/assets/favicon.png",
+      "sizes": "256x256",
       "type": "image/png"
     },
     {
-      "src": "assets/apple-touch-icon.png",
+      "src": "/assets/apple-touch-icon.png",
       "sizes": "180x180",
       "type": "image/png"
-    },
-    {
-      "src": "favicon.svg",
-      "sizes": "any",
-      "type": "image/svg+xml"
     }
   ]
 }

@@ -65,7 +65,7 @@ p { margin: 0; } ul, ol { margin: 0; padding: 0; list-style: none; }
 .btn-ghost:hover { border-color: var(--text); background: rgba(255,255,255,.06); }
 .btn-wa { background: rgba(37, 211, 102, .12); border: 1px solid rgba(37, 211, 102, .45); color: #8ff0b3; }
 .btn-wa:hover { background: rgba(37, 211, 102, .22); border-color: #25d366; color: #fff; }
-.btn svg { width: 18px; height: 18px; shrink: 0; }
+.btn svg { width: 18px; height: 18px; flex-shrink: 0; }
 .btn-sm { min-height: 40px; padding: 0 18px; font-size: 14.5px; }
 .burger { display: none; width: 44px; height: 44px; background: none; border: 1px solid var(--line-2); border-radius: 3px; cursor: pointer; align-items: center; justify-content: center; }
 .burger span, .burger span::before, .burger span::after { display: block; width: 18px; height: 1.5px; background: var(--hi); position: relative; content: ""; }
