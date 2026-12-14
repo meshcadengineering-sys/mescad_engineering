@@ -2,17 +2,17 @@
 <html lang="tr">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>MeshCAD Engineering | İmalat Resmi, 3D Modelleme ve Mukavemet Analizi</title>
 <meta name="description" content="İmalat resmi, 3D modelleme, sac metal açınım, kaynaklı konstrüksiyon ve mukavemet analizi. 4 kişilik mühendislik ekibi, 8–24 saatte teklif.">
 <meta name="theme-color" content="#05070a">
 <link rel="canonical" href="https://meshcadengineering.com/">
-<!-- Google Sekmeleri, Arama Sonuçları ve Mobil İçin Faviconlar (GitHub'daki assets/ klasörünü kullanır, ön izlemede SVG yedeğe geçer) -->
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%23f4f6f9'/%3E%3Cstop offset='35%25' stop-color='%23b8c0ca'/%3E%3Cstop offset='70%25' stop-color='%23e2e6ec'/%3E%3Cstop offset='100%25' stop-color='%238d95a0'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='10' fill='%2305070a'/%3E%3Cg transform='translate(32 32)'%3E%3Cg fill='url(%23g)'%3E%3Crect x='-27' y='-3' width='7' height='6' rx='1' transform='rotate(-45)'/%3E%3Crect x='-27' y='-3' width='7' height='6' rx='1' transform='rotate(-22.5)'/%3E%3Crect x='-27' y='-3' width='7' height='6' rx='1' transform='rotate(0)'/%3E%3Crect x='-27' y='-3' width='7' height='6' rx='1' transform='rotate(22.5)'/%3E%3Crect x='-27' y='-3' width='7' height='6' rx='1' transform='rotate(45)'/%3E%3Crect x='-27' y='-3' width='7' height='6' rx='1' transform='rotate(67.5)'/%3E%3Crect x='-27' y='-3' width='7' height='6' rx='1' transform='rotate(90)'/%3E%3Crect x='-27' y='-3' width='7' height='6' rx='1' transform='rotate(112.5)'/%3E%3Crect x='-27' y='-3' width='7' height='6' rx='1' transform='rotate(135)'/%3E%3C/g%3E%3Cpath d='M-15.5 -15.5 A22 22 0 1 0 15.5 15.5' fill='none' stroke='url(%23g)' stroke-width='4.2'/%3E%3Cpath d='M-12.5 -12.5 A17.5 17.5 0 1 0 12.5 12.5' fill='none' stroke='url(%23g)' stroke-width='1.3' opacity='.85'/%3E%3C/g%3E%3Cpath d='M16 42 V16 H22.5 L30 29 L37.5 16 H44 V42 H38 V26 L30 39 L22 26 V42 Z' fill='url(%23g)' stroke='%2305070a' stroke-width='1.5' stroke-linejoin='miter'/%3E%3Cpath d='M55 28.5 A11.5 11.5 0 1 0 55 41.5 L50.5 38 A6 6 0 1 1 50.5 32 Z' fill='url(%23g)' stroke='%2305070a' stroke-width='1.2'/%3E%3C/svg%3E">
 <link rel="icon" type="image/png" sizes="48x48" href="assets/favicon.png">
 <link rel="icon" type="image/png" sizes="192x192" href="assets/favicon.png">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="shortcut icon" href="assets/favicon.png">
 <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
-<!-- Sosyal Medya ve Google Paylaşım Meta Etiketleri -->
+<link rel="manifest" href="site.webmanifest">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="MeshCAD Engineering">
 <meta property="og:title" content="MeshCAD Engineering | İmalat Resmi, 3D Modelleme ve Mukavemet Analizi">
@@ -20,136 +20,19 @@
 <meta property="og:url" content="https://meshcadengineering.com/">
 <meta property="og:image" content="https://meshcadengineering.com/assets/og-image.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"MeshCAD Engineering","url":"https://meshcadengineering.com/","logo":"https://meshcadengineering.com/assets/logo-full.png","image":"https://meshcadengineering.com/assets/og-image.jpg","email":"meshcad.engineering@gmail.com","telephone":"+905466624411","areaServed":"Worldwide","sameAs":["https://www.instagram.com/meshcad_engineering"]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<!-- ... existing code ... -->
-.brand { display: inline-flex; align-items: center; }
-.brand img, .brand svg { height: 40px; width: auto; }
-.menu { display: flex; align-items: center; gap: 6px; }
-/* ... existing code ... */
-.fgrid { display: grid; grid-template-columns: 1.3fr 1.2fr .8fr; gap: 48px; }
-.footer .flogo { height: 40px; width: auto; margin-bottom: 18px; }
-.footer p { color: var(--mut); max-width: 38ch; font-size: 16px; }
-/* ... existing code ... */
-  /* GitHub'da orijinal assets/logo-full.png dosyasını yükler; ön izlemede yüklenemezse metalik SVG yedeğini gösterir */
-  function brandLogo(idPrefix) {
-    return `<img class="flogo" src="assets/logo-full.png" alt="MeshCAD Engineering" width="208" height="40" onerror="this.style.display='none';if(this.nextElementSibling)this.nextElementSibling.style.display='block'"><svg class="flogo" style="display:none" viewBox="0 0 292 56" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="MeshCAD Engineering">
-      <defs>
-// ... existing code ... -->
-      <line x1="270" y1="44.5" x2="287" y2="44.5" stroke="#8793a3" stroke-width="1"/>
-    </svg>`;
-  }
-// ... existing code ... -->
-    const bg = $(".burger"), mn = $("#menu");
-    if (bg) bg.addEventListener("click", () => { const o = mn.classList.toggle("open"); bg.setAttribute("aria-expanded", String(o)); });
-    $$("tr.row[data-href]").forEach(r => r.addEventListener("click", () => switchPage(r.dataset.href)));
-    $$("[data-svc]").forEach(a => a.addEventListener("click", () => { try { sessionStorage.setItem("meshcad-svc", a.dataset.svc); } catch (e) {} }));
-    $$("[data-qpick]").forEach(a => a.addEventListener("click", () => { Q.svc = a.dataset.qpick; Q.tierIdx = 0; }));
-    $$("[data-copy]").forEach(btn => btn.addEventListener("click", e => {
-      e.preventDefault(); e.stopPropagation();
-      copyText(btn.dataset.copy);
-      const orig = btn.textContent; btn.textContent = t("copied");
-      setTimeout(() => { btn.textContent = orig; }, 1600);
-    }));
-    const btt = $("#btt");
-    if (btt) btt.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
-  }
-// ... existing code ... -->
-  const RENDER = { index: pIndex, hizmetler: pHizmetler, fiyatlar: pFiyatlar, araclar: pAraclar, hakkimizda: pHakkimizda, iletisim: pIletisim };
-  const TITLE = { hizmetler: "nav_hizmetler", fiyatlar: "nav_fiyatlar", araclar: "nav_araclar", hakkimizda: "nav_hakkimizda", iletisim: "nav_iletisim" };
-  const PAGE_MAP = {
-    "index.html": "index", "index": "index", "": "index",
-    "hizmetler.html": "hizmetler", "hizmetler": "hizmetler",
-    "fiyatlar.html": "fiyatlar", "fiyatlar": "fiyatlar",
-    "araclar.html": "araclar", "araclar": "araclar",
-    "hakkimizda.html": "hakkimizda", "hakkimizda": "hakkimizda",
-    "iletisim.html": "iletisim", "iletisim": "iletisim"
-  };
-
-  function parseHash() {
-    const raw = decodeURIComponent((location.hash || "").replace(/^#/, ""));
-    if (!raw) return { p: "index", sub: "" };
-    const [first, ...rest] = raw.split("/");
-    const sub = rest.join("/");
-    if (PAGE_MAP[first]) return { p: PAGE_MAP[first], sub };
-    return { p: page || "index", sub: first };
-  }
-
-  function render(isSwitch, hashKey) {
-    document.documentElement.lang = lang;
-    if (!isSwitch) {
-      document.body.insertAdjacentHTML("afterbegin", '<div class="scroll-bar" aria-hidden="true"></div><div class="bg" aria-hidden="true"><div class="bg-grid"></div><canvas id="mesh"></canvas><div class="bg-vig"></div></div>');
-      meshBg();
-      window.addEventListener("scroll", () => {
-        const sb = $(".scroll-bar"), btt = $("#btt");
-        const sc = window.scrollY || document.documentElement.scrollTop;
-        const dh = document.documentElement.scrollHeight - document.documentElement.clientHeight;
-        if (sb && dh > 0) sb.style.width = Math.min(100, (sc / dh) * 100) + "%";
-        if (btt) btt.classList.toggle("show", sc > 360);
-      }, { passive: true });
-    }
-    $("#hdr").innerHTML = header();
-    $("#app").innerHTML = (RENDER[page] || pIndex)();
-    $("#ftr").innerHTML = footer();
-    document.title = page === "index" ? g("seo_baslik") : t(TITLE[page]) + " | " + g("firma_adi");
-    bindCommon();
-    bindExplorer(hashKey);
-    bindQuoteCalculator();
-    bindTools(hashKey);
-    bindForm();
-    if (hashKey && !["hizmetler", "araclar"].includes(page)) {
-      const el = document.getElementById(decodeURIComponent(hashKey));
-      if (el) setTimeout(() => el.scrollIntoView({ behavior: "smooth" }), 40);
-    }
-  }
-
-  function switchPage(href, fromPop) {
-    const [file, hash] = String(href || "").split("#");
-    const targetPage = PAGE_MAP[file] || "index";
-    const sub = hash || "";
-    page = targetPage;
-    document.body.dataset.page = page;
-    if (!fromPop) {
-      const nextHash = page === "index" ? (sub ? "#" + sub : "") : "#" + page + (sub ? "/" + sub : "");
-      try {
-        if (nextHash) history.pushState(null, "", nextHash);
-        else history.pushState(null, "", location.pathname + location.search);
-      } catch (e) {}
-    }
-    render(true, sub);
-    if (!sub) window.scrollTo({ top: 0, behavior: "smooth" });
-  }
-
-  function setLang(l) {
-    lang = l;
-    try { localStorage.setItem("meshcad-lang", l); } catch (e) {}
-    render(true);
-  }
-
-  document.addEventListener("click", e => {
-    const a = e.target.closest("a[href]");
-    if (!a) return;
-    const href = a.getAttribute("href");
-    if (!href || href.startsWith("http") || href.startsWith("mailto:") || href.startsWith("tel:") || href.startsWith("#")) return;
-    e.preventDefault();
-    switchPage(href);
-  });
-
-  window.addEventListener("popstate", () => {
-    const { p, sub } = parseHash();
-    page = p;
-    document.body.dataset.page = page;
-    render(true, sub);
-    if (!sub) window.scrollTo({ top: 0, behavior: "smooth" });
-  });
-
-  window.onload = function () {
-    const { p, sub } = parseHash();
-    page = p;
-    document.body.dataset.page = page;
-    render(false, sub);
-  };
-})();
-</script>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Chakra+Petch:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"MeshCAD Engineering","url":"https://meshcadengineering.com/","logo":"https://meshcadengineering.com/assets/logo-full.png","image":"https://meshcadengineering.com/assets/og-image.jpg","email":"meshcad.engineering@gmail.com","telephone":"+905466624411","areaServed":"Worldwide","sameAs":["https://www.instagram.com/meshcad_engineering"]}</script>
+</head>
+<body data-page="index">
+<a class="skip" href="#app">İçeriğe geç</a>
+<div id="hdr"></div>
+<main id="app"></main>
+<div id="ftr"></div>
+<noscript><p style="padding:24px;font-family:sans-serif;color:#ccc">Bu sayfanın görüntülenmesi için JavaScript gereklidir. İletişim: meshcad.engineering@gmail.com · +90 546 662 44 11</p></noscript>
+<script src="data.js"></script>
+<script src="site.js"></script>
 </body>
 </html>

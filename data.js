@@ -1,4 +1,4 @@
-/* MeshCAD site verisi. Bu dosya panel.html ile Excel'den üretilir, elle düzenlemeyin. Üretim: 2026-12-06 09:27 */
+/* MeshCAD Engineering — site verisi (v4) */
 window.SITE = {
  "genel": {
   "firma_adi": {
@@ -14,8 +14,8 @@ window.SITE = {
    "en": "Worldwide · Remote · Quote within 8–24 hours"
   },
   "durum": {
-   "tr": "Yeni proje kabul ediyoruz",
-   "en": "Accepting new projects"
+   "tr": "",
+   "en": ""
   },
   "telefon": {
    "tr": "+90 546 662 44 11",
@@ -70,8 +70,8 @@ window.SITE = {
    "en": "Get a quote"
   },
   "kdv_notu": {
-   "tr": "Fiyatlar KDV hariç başlangıç aralıklarıdır. Kesin tutar, işin kapsamına göre yazılı teklifte belirlenir.",
-   "en": "Prices exclude VAT and are indicative ranges. The exact amount is set in the written quote according to scope."
+   "tr": "Fiyatlar KDV hariç tahmini aralıklardır. Kesin tutar, verileriniz incelendikten sonra yazılı teklifte belirlenir.",
+   "en": "Prices exclude VAT and are indicative ranges. The exact amount is confirmed in the written quote after reviewing your data."
   },
   "para": {
    "tr": "₺",
@@ -79,7 +79,7 @@ window.SITE = {
   },
   "oncelik_carpani": {
    "tr": 1.6,
-   "en": ""
+   "en": 1.6
   },
   "hakkimizda_1": {
    "tr": "MeshCAD, dört kişilik bir makine mühendisliği ekibidir. İmalat resmi, 3D modelleme, sac metal açınım, kaynaklı konstrüksiyon ve mukavemet analizi işlerini uzaktan yürütürüz.",
@@ -94,12 +94,12 @@ window.SITE = {
    "en": "We publish our prices openly. The quote states scope, timing and total in writing; there are no surprise line items."
   },
   "liste_tarihi": {
-   "tr": "5 Aralık 2026",
-   "en": "5 December 2026"
+   "tr": "Aralık 2026",
+   "en": "December 2026"
   },
   "revizyon": {
-   "tr": "2026.01",
-   "en": "2026.01"
+   "tr": "2026.04",
+   "en": "2026.04"
   },
   "hazirlayan": {
    "tr": "MeshCAD Engineering",
@@ -334,6 +334,95 @@ window.SITE = {
     "en": "Tiered by part geometry."
    },
    "baslangic": 2500
+  }
+ ],
+ "girdiler": [
+  {
+   "id": "cad3d",
+   "ad": {
+    "tr": "Hazır 3D CAD Modeli",
+    "en": "Ready 3D CAD Model"
+   },
+   "uzanti": {
+    "tr": "STEP, IGES, SLDPRT, SLDASM, Parasolid",
+    "en": "STEP, IGES, SLDPRT, SLDASM, Parasolid"
+   },
+   "acik": {
+    "tr": "Mevcut 3D model üzerinden doğrudan işlem yapılır; modelleme süresi kısalır.",
+    "en": "Work starts directly from your 3D model, reducing turnaround."
+   },
+   "carpan": 0.85,
+   "etiket": {
+    "tr": "%15 avantajlı",
+    "en": "15% savings"
+   },
+   "haric": [
+    "3D-02",
+    "TM-06"
+   ]
+  },
+  {
+   "id": "cad2d",
+   "ad": {
+    "tr": "2D Teknik Çizim / PDF / DWG",
+    "en": "2D Drawing / PDF / DWG"
+   },
+   "uzanti": {
+    "tr": "DWG, DXF, PDF teknik resim",
+    "en": "DWG, DXF, PDF technical drawing"
+   },
+   "acik": {
+    "tr": "Ölçüleri tanımlı 2D çizimler üzerinden standart liste fiyatıyla çalışılır.",
+    "en": "Dimensioned 2D drawings follow the standard base pricing."
+   },
+   "carpan": 1,
+   "etiket": {
+    "tr": "Standart baz",
+    "en": "Standard base"
+   },
+   "haric": []
+  },
+  {
+   "id": "sketch",
+   "ad": {
+    "tr": "Ölçülü Fotoğraf / El Krokisi",
+    "en": "Dimensioned Photos / Hand Sketch"
+   },
+   "uzanti": {
+    "tr": "JPG, PNG, kâğıt kroki, ölçü notları",
+    "en": "JPG, PNG, hand sketch, measurement notes"
+   },
+   "acik": {
+    "tr": "Geometri yorumlama ve ölçü doğrulama aşaması eklenir.",
+    "en": "Includes geometry interpretation and dimension verification."
+   },
+   "carpan": 1.25,
+   "etiket": {
+    "tr": "+%25",
+    "en": "+25%"
+   },
+   "haric": []
+  },
+  {
+   "id": "sample",
+   "ad": {
+    "tr": "Fiziksel Numune / Yalnızca Fikir",
+    "en": "Physical Sample / Concept Only"
+   },
+   "uzanti": {
+    "tr": "Numune parça, referans görsel, tarif",
+    "en": "Physical sample, reference visual, brief"
+   },
+   "acik": {
+    "tr": "Ölçü çıkarma, konsept oluşturma ve sıfırdan mühendislik kurgusu içerir.",
+    "en": "Covers measurement extraction, concept creation and engineering from scratch."
+   },
+   "carpan": 1.35,
+   "etiket": {
+    "tr": "+%35",
+    "en": "+35%"
+   },
+   "haric": []
   }
  ],
  "fiyatlar": [
@@ -722,12 +811,12 @@ window.SITE = {
   },
   {
    "q": {
-    "tr": "Hangi dosyaları göndermeliyim?",
-    "en": "Which files should I send?"
+    "tr": "Hangi verileri göndermeliyim?",
+    "en": "Which data should I send?"
    },
    "a": {
-    "tr": "Elinizde ne varsa: fotoğraf, el çizimi, eski çizim, STEP veya DWG dosyası, numune ölçüleri. Telefonla çekilmiş bir kroki bile başlangıç için yeterlidir.",
-    "en": "Whatever you have: photos, hand sketches, old drawings, STEP or DWG files, sample measurements. Even a sketch photographed with a phone is enough to start."
+    "tr": "Elinizdeki verileri gönderiniz: fotoğraf, el çizimi, eski çizim, STEP veya DWG dosyası, numune ölçüleri. Telefonla çekilmiş ölçülü bir kroki bile başlangıç için yeterlidir.",
+    "en": "Send the data you have: photos, hand sketches, old drawings, STEP or DWG files, sample measurements. Even a dimensioned sketch photographed with a phone is enough to start."
    },
    "grup": "Genel"
   },
@@ -748,10 +837,21 @@ window.SITE = {
     "en": "Will my projects stay confidential?"
    },
    "a": {
-    "tr": "Projeleriniz üçüncü kişilerle paylaşılmaz. Talep ederseniz gizlilik sözleşmesi (NDA) imzalarız.",
-    "en": "Your projects are not shared with third parties. We sign a non-disclosure agreement (NDA) if you ask."
+    "tr": "Projeleriniz üçüncü kişilerle kesinlikle paylaşılmaz. Talep etmeniz halinde işe başlamadan önce ücretsiz gizlilik sözleşmesi (NDA) imzalarız.",
+    "en": "Your projects are never shared with third parties. On request, we sign a free non-disclosure agreement (NDA) before starting."
    },
    "grup": "Genel"
+  },
+  {
+   "q": {
+    "tr": "Gönderdiğim dosya türü fiyatı neden etkiliyor?",
+    "en": "Why does the file type I send affect pricing?"
+   },
+   "a": {
+    "tr": "Hazır ve temiz bir 3D CAD modeli gönderdiğinizde modelleme süresi ortadan kalktığı için %15 avantaj sağlanır. Fotoğraf, el krokisi veya fiziksel numunede geometri çıkarımı ve ölçü doğrulama aşaması eklendiği için tutar buna göre şekillenir.",
+    "en": "When you provide a ready 3D CAD model, modelling time is saved and a 15% advantage applies. Photos, hand sketches or physical samples require geometry extraction and verification."
+   },
+   "grup": "Fiyat"
   },
   {
    "q": {
@@ -759,19 +859,8 @@ window.SITE = {
     "en": "Why are prices given as a range?"
    },
    "a": {
-    "tr": "Aynı kademedeki iki parça birbirinden farklı olabilir. Aralığın alt ucu en sade, üst ucu en yoğun parçayı gösterir. Kesin tutar, parçayı gördükten sonra yazılı teklifte netleşir.",
-    "en": "Two parts in the same tier can differ. The low end is the simplest part, the high end the densest. The exact amount is fixed in the written quote after we see the part."
-   },
-   "grup": "Fiyat"
-  },
-  {
-   "q": {
-    "tr": "3D modelim var, sadece imalat resmi istiyorum. Fiyat düşer mi?",
-    "en": "I already have a 3D model and only need drawings. Is it cheaper?"
-   },
-   "a": {
-    "tr": "Evet. Yalnızca İmalat resmi hizmeti fiyatlandırılır, modelleme ücreti eklenmez.",
-    "en": "Yes. Only the Manufacturing drawings service is priced; no modelling fee is added."
+    "tr": "Aynı kademedeki iki parça detay yoğunluğu açısından farklı olabilir. Kesin tutar, verilerinizi gördükten sonra yazılı teklifte netleşir ve sonradan sürpriz kalem çıkmaz.",
+    "en": "Two parts in the same tier may differ in detail density. The exact fee is fixed in the written quote after reviewing your data, with no hidden extras."
    },
    "grup": "Fiyat"
   },
@@ -781,8 +870,8 @@ window.SITE = {
     "en": "Are revisions charged?"
    },
    "a": {
-    "tr": "Revizyon kapsamı teklifte yazılır. Kapsam içindeki düzeltmeler ücretsizdir; kapsam dışına çıkan değişiklik için işe başlamadan önce size fiyat söyleriz.",
-    "en": "The revision scope is written in the quote. Corrections within scope are free; for changes outside it we give you a price before starting."
+    "tr": "Revizyon kapsamı teklifte yazılı belirtilir. Kapsam içindeki düzeltmeler ücretsizdir; kapsam dışına çıkan yeni tasarım değişiklikleri için başlamadan önce onaylı ek fiyat paylaşılır.",
+    "en": "Revision scope is stated in the written quote. In-scope corrections are free; out-of-scope redesign changes are quoted before starting."
    },
    "grup": "Fiyat"
   },
@@ -803,8 +892,8 @@ window.SITE = {
     "en": "How does payment work?"
    },
    "a": {
-    "tr": "Ödeme planı, teklifle birlikte yazılı olarak paylaşılır.",
-    "en": "The payment plan is shared in writing together with the quote."
+    "tr": "Ödeme planı, kapsam ve teslim tarihiyle birlikte yazılı teklifte paylaşılır.",
+    "en": "The payment plan is shared in writing together with scope and delivery schedule."
    },
    "grup": "Fiyat"
   }
@@ -884,6 +973,110 @@ window.SITE = {
     }
    }
   ],
+  "guven": [
+   {
+    "baslik": {
+     "tr": "Ücretsiz Gizlilik (NDA)",
+     "en": "Free NDA Protection"
+    },
+    "acik": {
+     "tr": "Tüm teknik verileriniz gizli tutulur; talep halinde ön sözleşme imzalanır.",
+     "en": "All technical data stays confidential; NDA signed on request."
+    }
+   },
+   {
+    "baslik": {
+     "tr": "%100 Kaynak Dosya",
+     "en": "100% Source File Ownership"
+    },
+    "acik": {
+     "tr": "SLDPRT, STEP, DXF ve PDF dosyalarının tamamı eksiksiz teslim edilir.",
+     "en": "Full delivery of SLDPRT, STEP, DXF and PDF files."
+    }
+   },
+   {
+    "baslik": {
+     "tr": "Çift Göz DFM Kontrolü",
+     "en": "Dual-Engineer DFM Check"
+    },
+    "acik": {
+     "tr": "Her çizim teslim öncesinde ikinci bir mühendis tarafından imalat gözüyle denetlenir.",
+     "en": "Every drawing is reviewed by a second engineer for manufacturability."
+    }
+   },
+   {
+    "baslik": {
+     "tr": "Yazılı Kapsam & Net Fiyat",
+     "en": "Written Scope & Clear Fee"
+    },
+    "acik": {
+     "tr": "Başlamadan önce kapsam, revizyon hakkı ve teslim tarihi yazılı netleşir.",
+     "en": "Scope, revisions and delivery date are fixed in writing upfront."
+    }
+   }
+  ],
+  "dfm": [
+   {
+    "baslik": {
+     "tr": "Lazer / Plazma Kesim",
+     "en": "Laser / Plasma Cutting"
+    },
+    "acik": {
+     "tr": "Minimum delik çapı, kenar mesafesi ve kesim boşlukları atölye tezgâhına göre doğrulanır.",
+     "en": "Minimum hole diameters, edge distances and kerf clearances verified."
+    }
+   },
+   {
+    "baslik": {
+     "tr": "Abkant Büküm & Kalıp",
+     "en": "Press Brake & Tooling"
+    },
+    "acik": {
+     "tr": "Büküm sırası, V-kalıp uygunluğu, minimum flanş boyu ve büküm boşaltmaları kontrol edilir.",
+     "en": "Bend sequence, V-die compatibility, minimum flange and bend reliefs checked."
+    }
+   },
+   {
+    "baslik": {
+     "tr": "Kaynak & Torç Erişimi",
+     "en": "Welding & Torch Access"
+    },
+    "acik": {
+     "tr": "Kaynak ağzı açıları, torç erişimi ve termal çarpılma riskleri çizim aşamasında çözülür.",
+     "en": "Weld prep angles, torch access and distortion risks resolved in design."
+    }
+   },
+   {
+    "baslik": {
+     "tr": "Talaşlı İmalat & Tolerans",
+     "en": "Machining & Tolerances"
+    },
+    "acik": {
+     "tr": "Gereksiz dar toleranslarla maliyeti artırmadan çalışan ISO 2768 / GD&T tanımları yazılır.",
+     "en": "Practical ISO 2768 / GD&T tolerances without unnecessary machining cost."
+    }
+   },
+   {
+    "baslik": {
+     "tr": "Montaj & Çarpışma",
+     "en": "Assembly & Interference"
+    },
+    "acik": {
+     "tr": "Cıvata anahtar ağzı, geçme boşlukları ve hareketli parça çakışmaları 3D ortamda test edilir.",
+     "en": "Tool clearances, fits and moving-part interferences checked in 3D."
+    }
+   },
+   {
+    "baslik": {
+     "tr": "Standart Profil & Sac",
+     "en": "Standard Profiles & Sheets"
+    },
+    "acik": {
+     "tr": "Piyasada kolay bulunan standart profil, boru ve sac kalınlıkları seçilerek fire azaltılır.",
+     "en": "Readily available standard profiles and sheet gauges chosen to cut waste."
+    }
+   }
+  ],
   "neden": [
    {
     "baslik": {
@@ -919,8 +1112,8 @@ window.SITE = {
      "en": "Clear scope, open pricing"
     },
     "acik": {
-     "tr": "Fiyat aralıklarını sitede görürsünüz. Teklifte kapsam, süre ve tutar yazılı gelir; sürpriz kalem çıkmaz.",
-     "en": "You see price ranges on the site. The quote states scope, timing and total in writing; no surprise line items."
+     "tr": "Tahmini tutarı hesaplayıcıda görürsünüz. Teklifte kapsam, süre ve tutar yazılı gelir; sürpriz kalem çıkmaz.",
+     "en": "See the estimate in our calculator. The quote states scope, timing and total in writing; no surprise line items."
     },
     "deger": {
      "tr": "",
@@ -945,12 +1138,12 @@ window.SITE = {
   "surec": [
    {
     "baslik": {
-     "tr": "Projeyi anlatın",
-     "en": "Describe the project"
+     "tr": "Verilerinizi gönderin",
+     "en": "Send your data"
     },
     "acik": {
-     "tr": "Fotoğraf, eskiz, eski çizim ya da numune gönderin. Telefonla çekilmiş bir kroki bile yeterli.",
-     "en": "Send photos, sketches, old drawings or a sample. Even a phone-photo sketch is enough."
+     "tr": "Fotoğraf, eskiz, eski çizim, 3D model ya da numune ölçülerini paylaşın.",
+     "en": "Share photos, sketches, old drawings, 3D models or sample measurements."
     },
     "deger": {
      "tr": "Aynı gün",
@@ -991,8 +1184,8 @@ window.SITE = {
      "en": "Manufacturability check"
     },
     "acik": {
-     "tr": "Çizim size gelmeden önce imalat gözüyle denetlenir.",
-     "en": "The drawing is reviewed with a manufacturing eye before it reaches you."
+     "tr": "Çizim size gelmeden önce ikinci bir mühendis tarafından imalat gözüyle denetlenir.",
+     "en": "The drawing is reviewed by a second engineer with a manufacturing eye before delivery."
     },
     "deger": {
      "tr": "Her projede",
@@ -1144,7 +1337,28 @@ window.SITE = {
     }
    }
   ],
-  "yapmadik": [],
+  "yapmadik": [
+   {
+    "baslik": {
+     "tr": "Mimari ve inşaat statik projeleri",
+     "en": "Architectural and civil structural projects"
+    },
+    "acik": {
+     "tr": "Bina ruhsat projeleri, betonarme statik hesaplar ve mimari çizimler kapsamımız dışındadır; yalnızca makine ve çelik ekipman konstrüksiyonu çalışırız.",
+     "en": "Building permit drawings, reinforced concrete statics and architectural plans are outside our scope; we focus strictly on machinery and steel equipment structures."
+    }
+   },
+   {
+    "baslik": {
+     "tr": "Fiziksel talaşlı veya kaynaklı imalat",
+     "en": "Physical machining or welding fabrication"
+    },
+    "acik": {
+     "tr": "Atölye üretimi yapmıyoruz; üretim yerinize doğrudan girecek hatasız mühendislik ve imalat dosyalarını hazırlıyoruz.",
+     "en": "We do not run physical workshop fabrication; we deliver error-free engineering and manufacturing files ready for your shop floor."
+    }
+   }
+  ],
   "ekip": []
  }
 };

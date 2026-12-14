@@ -1,24 +1,15 @@
-# MeshCAD Engineering web sitesi
+# MeshCAD Engineering Web Sitesi (v4)
 
-Statik site (HTML + CSS + JS). Derleme gerektirmez, GitHub Pages ile doğrudan yayınlanır.
+Statik mühendislik ve CAD hizmetleri web sitesi (HTML + CSS + JS). Derleme gerektirmez, GitHub Pages ve Vercel ile doğrudan yayınlanır.
 
-## Yayınlama (GitHub Pages)
-1. GitHub'da yeni bir repo açın (örn. `meshcad-site`).
-2. Bu klasördeki **tüm dosyaları** repoya yükleyin (Add file > Upload files). `index.html` repo kökünde olmalı.
-3. Repo > Settings > Pages > Source: `Deploy from a branch`, Branch: `main` / `(root)` > Save.
-4. Alan adı: Settings > Pages > Custom domain alanına `meshcadengineering.com` yazın.
-   Alan adı sağlayıcınızda DNS kayıtları:
-   - A kaydı (@): 185.199.108.153 / 185.199.109.153 / 185.199.110.153 / 185.199.111.153
-   - CNAME (www): `KULLANICIADINIZ.github.io`
-5. "Enforce HTTPS" kutusunu işaretleyin.
+## GitHub'a Güncelleme Yükleme
+1. `meshcad_engineering_v4.zip` dosyasını bir klasöre çıkarın.
+2. GitHub deponuzun ana dizininde **Add file > Upload files** butonuna tıklayın.
+3. Klasörün içindeki tüm 18 dosyayı seçip yükleme alanına sürükleyin ve **Commit changes** butonuna basın.
+4. Deponuzdaki mevcut `assets/` klasörü (orijinal PNG logonuz ve faviconlarınız) korunur.
 
-## Düzenleme
-- Fiyatlar ve form ayarı: `script.js` en üstündeki `CONFIG`.
-- İngilizce metinler: `script.js` içindeki `EN`; Türkçe metinler `index.html` içindedir.
-- Renkler ve yazı tipleri: `style.css` en üstündeki `:root`.
-- İletişim bilgileri: `index.html` içinde (telefon, e-posta, Instagram) ve `script.js` `CONFIG`.
-
-## İletişim formu
-GitHub Pages sunucu çalıştırmaz. İki seçenek:
-- `formEndpoint` boş: form, ziyaretçinin e-posta uygulamasını açar (varsayılan).
-- Formspree (ücretsiz): formspree.io'da form oluşturun, aldığınız adresi `formEndpoint` içine yazın.
+## Dosya Yapısı
+- `data.js` — Hizmetler, veri türü çarpanları, fiyat aralıkları, DFM ve güven içerikleri (TR/EN)
+- `site.js` — Ayrıntılı fiyat hesaplayıcı, sac büküm & abkant tonajı, 23 malzemeli ağırlık hesabı ve iletişim formu
+- `style.css` — Koyu mühendislik teması ve mobil uyumlu düzen
+- `favicon.svg` & `site.webmanifest` — Google sekmeleri ve mobil cihaz ikon desteği
