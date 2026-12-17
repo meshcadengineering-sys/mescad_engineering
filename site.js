@@ -223,7 +223,7 @@
   const validInputsFor = kod => inputs.filter(x => !(x.haric || []).includes(kod));
   const waIcon = '<svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16.04 3C9.4 3 4.01 8.38 4.01 15.02c0 2.12.55 4.19 1.6 6.01L4 29l8.17-1.57a12 12 0 0 0 3.87.64h.01C22.68 28.07 28 22.69 28 16.05 28 9.4 22.68 3 16.04 3Zm5.45 14.62c-.3-.15-1.77-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.27-.47-2.42-1.5-.9-.8-1.5-1.78-1.67-2.08-.17-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.7.63.71.23 1.36.2 1.88.12.57-.09 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35Z"/></svg>';
   const checkIcon = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>';
-  const ICONS = ['<path d="M4 4h16v16H4z"/><path d="M4 9h5M4 14h3M9 4v5M14 4v3"/>', '<path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M12 12l8-4.5M12 12v9M12 12L4 7.5"/>', '<path d="M3 17l6-10h12l-6 10z"/><path d="M9 7l-3 10"/>', '<path d="M3 8h18v3H3zM3 13h18v3H3z"/><path d="M8 11v2M16 11v2"/>', '<path d="M3 18c4-10 6-10 9-4s5 2 9-8"/><path d="M3 21h18"/>', '<circle cx="12" cy="12" r="3"/><path d="M4 8V4h4M20 8V4h-4M4 16v4h4M20 16v4h-4"/>'];
+  const ICONS = ['<path d="M4 4h16v16H4z"/><path d="M4 9h5M4 14h3M9 4v5M14 4v3"/>', '<path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M12 12l8-4.5M12 12v9M12 12L4 7.5"/>', '<path d="M3 17l6-10h12l-6 10z"/><path d="M9 7l-3 10"/>', '<path d="M3 8h18v3H3zM3 13h18v3H3z"/><path d="M8 11v2M16 11v2"/>', '<path d="M3 18c4-10 6-10 9-4s5 2 9-8"/><path d="M3 21h18"/>', '<circle cx="12" cy="12" r="3"/><path d="M4 8V4h4M20 8V4h-4M4 16v4h4M20 16v4h-4"/>', '<path d="M12 2l7 4v7l-7 4-7-4V6z"/><path d="M12 9l7-3M12 9v8M12 9L5 6"/><path d="M3 20h18"/>'];
   const WHY = ['<path d="M5 12l5 5L20 7"/>', '<circle cx="9" cy="9" r="3.2"/><circle cx="17" cy="10" r="2.4"/><path d="M3 20c0-3.5 2.7-6 6-6s6 2.5 6 6M15 15c3 0 6 1.7 6 5"/>', '<path d="M4 5h16v14H4zM4 10h16M10 5v14"/>', '<path d="M7 3h8l4 4v14H7z"/><path d="M15 3v4h4M10 13h6M10 17h6"/>'];
   const ic = p => '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true">' + p + "</svg>";
   const PAGES = [["hizmetler", "hizmetler.html"], ["fiyatlar", "fiyatlar.html"], ["araclar", "araclar.html"], ["projeler", "projeler.html"], ["notlar", "notlar.html"], ["hakkimizda", "hakkimizda.html"], ["iletisim", "iletisim.html"]];
@@ -302,10 +302,10 @@
         ${alan.length ? `<div style="margin-top:28px;display:flex;gap:14px;align-items:center;flex-wrap:wrap"><span style="color:var(--mut)">${esc(t("areas_t"))}</span><ul class="chips">${alan.map(x => `<li>${esc(L(x.baslik))}</li>`).join("")}</ul></div>` : ""}
       </div></section>
     <section class="sec"><div class="wrap">${sech(t("sv_k"), t("sv_h"), t("sv_p"))}
-      <div class="tiles">${svcs.map((s, i) => `<a class="tile glass" href="hizmetler.html#${esc(s.kod)}">${ic(ICONS[i % ICONS.length])}<h3>${esc(L(s.ad))}</h3><p>${esc(L(s.ne))}</p><div class="meta"><b>${priceOf(s)}</b><span>${esc(L(s.birim))}</span></div></a>`).join("")}</div></div></section>
-    ${dfm.length ? `<section class="sec"><div class="wrap">${sech(t("dfm_k"), t("dfm_h"), t("dfm_p"))}<div class="dfm-grid">${dfm.map((x, i) => `<article class="dfm-card glass"><span class="dfm-num">0${i + 1}</span><h3>${esc(L(x.baslik))}</h3><p>${esc(L(x.acik))}</p></article>`).join("")}</div></div></section>` : ""}
-    ${neden.length ? `<section class="sec"><div class="wrap">${sech(t("why_k"), t("why_h"), t("why_p"))}<div class="why">${neden.map((x, i) => `<article class="glass">${ic(WHY[i % WHY.length])}<div><h3>${esc(L(x.baslik))}</h3><p>${esc(L(x.acik))}</p></div></article>`).join("")}</div></div></section>` : ""}
-    ${surec.length ? `<section class="sec"><div class="wrap flow">${sech(t("flow_k"), t("flow_h"), t("flow_p"))}<ol class="tl">${surec.map(x => `<li><h3>${esc(L(x.baslik))}</h3><p>${esc(L(x.acik))}</p>${L(x.deger) ? `<em>${esc(L(x.deger))}</em>` : ""}</li>`).join("")}</ol></div></section>` : ""}
+      <div class="tiles">${svcs.map((s, i) => s.kod === "CP-07"
+        ? `<a class="tile tile-pack glass" href="hizmetler.html#${esc(s.kod)}">${ic(ICONS[i % ICONS.length])}<div class="tp-body"><span class="tp-tag">${lang === "tr" ? "Paket Avantajı · %10 İndirimli" : "Bundle Offer · 10% Off"}</span><h3>${esc(L(s.ad))}</h3><p>${esc(L(s.ne))}</p></div><div class="meta"><b>${priceOf(s)}</b><span>${esc(L(s.birim))}</span></div></a>`
+        : `<a class="tile glass" href="hizmetler.html#${esc(s.kod)}">${ic(ICONS[i % ICONS.length])}<h3>${esc(L(s.ad))}</h3><p>${esc(L(s.ne))}</p><div class="meta"><b>${priceOf(s)}</b><span>${esc(L(s.birim))}</span></div></a>`
+      ).join("")}</div></div></section>
     <section class="sec" style="padding-bottom:0"><div class="wrap"><div class="band glass"><div><div class="lbl">${esc(t("pr_k"))}</div><h2>${esc(t("pr_h"))}</h2><p>${esc(t("pr_p"))}</p></div>
       <div class="row"><a class="btn btn-primary" href="fiyatlar.html">${esc(t("pr_b1"))}</a><a class="btn btn-ghost" href="araclar.html">${esc(t("pr_b2"))}</a></div></div></div></section>
     ${band()}`;
@@ -363,7 +363,7 @@
                 <label class="addon-item"><input type="checkbox" id="q_nda" ${Q.nda ? "checked" : ""}><div class="a-txt"><b>${esc(t("ad_nda"))}</b><small>${esc(t("ad_nda_s"))}</small></div><span class="a-price free">${esc(t("free"))}</span></label>
                 <div class="addon-item" style="cursor:default"><input type="checkbox" checked disabled><div class="a-txt"><b>${esc(t("ad_dfm"))}</b><small>${esc(t("ad_dfm_s"))}</small></div><span class="a-price free">${esc(t("free"))}</span></div>
                 <label class="addon-item"><input type="checkbox" id="q_fmt" ${Q.fmtPack ? "checked" : ""}><div class="a-txt"><b>${esc(t("ad_fmt"))}</b><small>${esc(t("ad_fmt_s"))}</small></div><span class="a-price">+${money(500)}</span></label>
-                <label class="addon-item"><input type="checkbox" id="q_rep" ${Q.report ? "checked" : ""}><div class="a-txt"><b>${esc(t("ad_rep"))}</b><small>${esc(t("ad_rep_s"))}</small></div><span class="a-price">+${money(3500)}</span></label>
+                <label class="addon-item"><input type="checkbox" id="q_rep" ${Q.report ? "checked" : ""}><div class="a-txt"><b>${esc(t("ad_rep"))}</b><small>${esc(t("ad_rep_s"))}</small></div><span class="a-price">+${range(1000, 3500)}</span></label>
                 <label class="addon-item"><input type="checkbox" id="q_rev" ${Q.extraRev ? "checked" : ""}><div class="a-txt"><b>${esc(t("ad_rev"))}</b><small>${esc(t("ad_rev_s"))}</small></div><span class="a-price">+%10</span></label>
               </div>
             </div>
@@ -604,7 +604,7 @@
       const tier = tiers[Q.tierIdx];
 
       qSvcs.innerHTML = svcs.map(s => `<button type="button" class="opt-card" data-qsvc="${esc(s.kod)}" aria-pressed="${s.kod === Q.svc}">
-        <b>${esc(L(s.ad))}</b><span>${esc(L(s.ne))}</span><span class="badge">${priceOf(s)} / ${esc(L(s.birim))}</span>
+        <b>${esc(L(s.ad))}</b><span>${esc(L(s.ne))}</span><span class="badge${s.kod === "CP-07" ? " badge-ok" : ""}">${priceOf(s)} / ${esc(L(s.birim))}</span>
       </button>`).join("");
       $$("[data-qsvc]", qSvcs).forEach(b => b.addEventListener("click", () => { Q.svc = b.dataset.qsvc; Q.tierIdx = 0; renderCalc(); }));
 
@@ -632,10 +632,10 @@
       let a = baseMin * inpObj.carpan * (1 + deliv.oran);
       let b = baseMax * inpObj.carpan * (1 + deliv.oran);
       if (Q.extraRev) { a *= 1.1; b *= 1.1; }
-      let fixedAdd = (Q.fmtPack ? 500 : 0) + (Q.report ? 3500 : 0);
-      a = Math.round((a + fixedAdd) / 50) * 50;
-      b = Math.round((b + fixedAdd) / 50) * 50;
-
+      let fixedMin = (Q.fmtPack ? 500 : 0) + (Q.report ? 1000 : 0);
+      let fixedMax = (Q.fmtPack ? 500 : 0) + (Q.report ? 3500 : 0);
+      a = Math.round((a + fixedMin) / 50) * 50;
+      b = Math.round((b + fixedMax) / 50) * 50;
       const addonsTxt = [];
       if (Q.nda) addonsTxt.push("NDA");
       if (Q.fmtPack) addonsTxt.push("DWG/DXF/STL");

@@ -135,6 +135,11 @@ p { margin: 0; } ul, ol { margin: 0; padding: 0; list-style: none; }
 .tile .meta { margin-top: auto; padding-top: 22px; display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
 .tile .meta b { font: 600 22px var(--head); color: var(--hi); }
 .tile .meta span { font-size: 14px; color: var(--mut); }
+.tile-pack { grid-column: 1 / -1; flex-direction: row; align-items: center; justify-content: space-between; gap: 28px; border-color: rgba(95, 211, 141, .35); background: linear-gradient(120deg, rgba(95, 211, 141, .08), rgba(14, 19, 27, .82) 55%); }
+.tile-pack .ic { margin-bottom: 0; flex: none; stroke: var(--ok); }
+.tile-pack .tp-body { flex: 1; }
+.tile-pack .meta { margin-top: 0; padding-top: 0; flex-direction: column; align-items: flex-end; text-align: right; flex: none; }
+.tile-pack .tp-tag { display: inline-block; font: 600 12px var(--head); color: var(--ok); background: rgba(95, 211, 141, .12); border: 1px solid rgba(95, 211, 141, .38); padding: 2px 10px; border-radius: 99px; margin-bottom: 8px; }
 
 /* ---------- DFM 6 Nokta Denetimi ---------- */
 .dfm-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
@@ -369,6 +374,8 @@ p { margin: 0; } ul, ol { margin: 0; padding: 0; list-style: none; }
   .nav .btn { display: none; }
   .sec { padding: 64px 0; } .pagehead { padding: 48px 0 26px; } .hero { padding: 42px 0 24px; }
   .why, .nots, .formats, .opt-grid-3 { grid-template-columns: 1fr; }
+  .tile-pack { flex-direction: column; align-items: flex-start; gap: 14px; }
+  .tile-pack .meta { align-items: flex-start; text-align: left; }
   .pane, .box, .cstep, .summary-box, .tool .info, .tool .body, .formbox { padding: 22px 18px; }
   .why article { padding: 22px 18px; }
   .tbl .hm { display: none; }

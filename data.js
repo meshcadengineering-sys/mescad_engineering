@@ -334,6 +334,42 @@ window.SITE = {
     "en": "Tiered by part geometry."
    },
    "baslangic": 2500
+  },
+  {
+   "kod": "CP-07",
+   "ad": {
+    "tr": "3D Modelleme + Teknik Çizim Paketi (%10 Avantajlı)",
+    "en": "3D Modelling + Technical Drawing Pack (10% Off)"
+   },
+   "ne": {
+    "tr": "Hem 3D katı model hem de imalat resmi birlikte — ayrı alıma göre %10 indirimli",
+    "en": "Both 3D solid model and manufacturing drawings together — 10% off combined pricing"
+   },
+   "acik": {
+    "tr": "Fikrinizden veya eskizinizden başlayıp parametrik 3D modeli kurar, aynı pakette atölyeye hazır teknik resmi çıkarırız. İki hizmeti ayrı almak yerine toplam tutarda %10 paket indirimi uygulanır.",
+    "en": "We build the parametric 3D model from your sketch or concept and deliver production-ready technical drawings in one package, with 10% off the combined price."
+   },
+   "maddeler": {
+    "tr": [
+     "Parametrik 3D katı model (SLDPRT, STEP, STL)",
+     "Ölçü, tolerans ve malzeme notları tam imalat resmi (PDF, DWG)",
+     "İki hizmeti ayrı almaya kıyasla toplam fiyatta %10 paket avantajı"
+    ],
+    "en": [
+     "Parametric 3D solid model (SLDPRT, STEP, STL)",
+     "Complete manufacturing drawings with tolerances & BOM (PDF, DWG)",
+     "10% package discount compared to ordering separately"
+    ]
+   },
+   "birim": {
+    "tr": "parça başı",
+    "en": "per part"
+   },
+   "not": {
+    "tr": "3D katı modelleme + imalat resmi toplam tutarı üzerinden %10 indirimlidir.",
+    "en": "10% discounted off the combined 3D modelling + technical drawing total."
+   },
+   "baslangic": 2025
   }
  ],
  "girdiler": [
@@ -358,7 +394,8 @@ window.SITE = {
    },
    "haric": [
     "3D-02",
-    "TM-06"
+    "TM-06",
+    "CP-07"
    ]
   },
   {
@@ -695,6 +732,51 @@ window.SITE = {
    "max": 20000,
    "omin": 19200,
    "omax": 32000
+  },
+  {
+   "kod": "CP-07",
+   "kademe": {
+    "tr": "Basit",
+    "en": "Simple"
+   },
+   "kriter": {
+    "tr": "Prizmatik 3D model + A4/A3 temel imalat resmi (%10 paket indirimli)",
+    "en": "Prismatic 3D model + A4/A3 basic drawing (10% pack discount)"
+   },
+   "min": 2025,
+   "max": 3240,
+   "omin": 3240,
+   "omax": 5175
+  },
+  {
+   "kod": "CP-07",
+   "kademe": {
+    "tr": "Orta",
+    "en": "Medium"
+   },
+   "kriter": {
+    "tr": "Çok adımlı 3D model + GD&T ve yüzey toleranslı resim (%10 paket indirimli)",
+    "en": "Multi-feature 3D model + GD&T manufacturing drawing (10% pack discount)"
+   },
+   "min": 4500,
+   "max": 7650,
+   "omin": 7200,
+   "omax": 12240
+  },
+  {
+   "kod": "CP-07",
+   "kademe": {
+    "tr": "Karmaşık",
+    "en": "Complex"
+   },
+   "kriter": {
+    "tr": "Serbest yüzey / montaj 3D modeli + BOM ve balonlu pafta (%10 paket indirimli)",
+    "en": "Complex 3D model/assembly + BOM & ballooned drawing (10% pack discount)"
+   },
+   "min": 10800,
+   "max": 18000,
+   "omin": 17280,
+   "omax": 28800
   }
  ],
  "teslim": [
@@ -724,7 +806,7 @@ window.SITE = {
     "tr": "Acil teslim — ertesi gün",
     "en": "Rush — next day"
    },
-   "oran": 1
+   "oran": 0.75
   }
  ],
  "hacim": [
@@ -782,8 +864,8 @@ window.SITE = {
     "en": "Technical report / opinion letter"
    },
    "deger": {
-    "tr": "3.000 – 6.000 ₺",
-    "en": "3,000 – 6,000 ₺"
+    "tr": "1.000 – 3.500 ₺",
+    "en": "1,000 – 3,500 ₺"
    }
   },
   {
