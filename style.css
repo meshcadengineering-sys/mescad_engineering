@@ -285,14 +285,15 @@ p { margin: 0; } ul, ol { margin: 0; padding: 0; list-style: none; }
 .mode-pills { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 18px; }
 .mode-pills button { padding: 7px 14px; border: 1px solid var(--line-2); border-radius: 3px; background: rgba(5, 7, 10, .55); font: 600 14px var(--head); color: var(--mut); cursor: pointer; }
 .mode-pills button[aria-pressed="true"] { background: var(--acc); color: #05070a; border-color: var(--acc); }
-.fld { display: grid; gap: 6px; margin-bottom: 16px; }
+.fld { display: grid; align-content: start; gap: 6px; margin-bottom: 16px; }
 .fld label { font: 500 14.5px var(--head); color: var(--text); }
 .fld input, .fld select, .fld textarea { width: 100%; min-height: 46px; background: rgba(5, 7, 10, .75); border: 1px solid var(--line-2); border-radius: 3px; padding: 10px 14px; transition: border-color .2s; }
+.fld input, .fld select { height: 46px; }
 .fld textarea { min-height: 140px; resize: vertical; }
 .fld input:focus, .fld select:focus, .fld textarea:focus { outline: none; border-color: var(--acc); box-shadow: 0 0 0 3px rgba(127, 176, 220, .18); }
 .fld select option, .fld select optgroup { background: #0a0e14; color: var(--hi); }
-.fg { display: grid; grid-template-columns: 1fr 1fr; gap: 0 16px; }
-.fg-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0 14px; }
+.fg { display: grid; grid-template-columns: 1fr 1fr; gap: 0 16px; align-items: start; }
+.fg-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0 14px; align-items: start; }
 .out { border-top: 1px dashed var(--line-2); margin-top: 8px; padding-top: 18px; }
 .out small { color: var(--mut); font-size: 14px; display: block; }
 .out strong { display: block; font: 700 clamp(24px, 3.2vw, 34px)/1.15 var(--head); color: var(--hi); margin: 6px 0; }
