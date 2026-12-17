@@ -85,7 +85,7 @@
       st1: "Hizmet seçin", st2: "Bize ne göndereceksiniz?", st2_sub: "Gönderdiğiniz verinin türü çalışma süresini ve tahmini fiyatı doğrudan etkiler.",
       st2_note: "Seçtiğiniz hizmet 3D model üretimini kapsadığı için hazır 3D CAD modeli girdi olarak seçilemez.",
       st3: "Karmaşıklık kademesi, adet ve teslim hızı", st4: "Ek seçenekler ve güvenceler",
-      qty_lbl: "Parça / Pafta / Proje Adedi", qty_hint: "11 ve üzeri adetlerde kademeli toplu iş indirimi otomatik uygulanır.",
+      qty_lbl: "Parça / Pafta / Proje Adedi", qty_hint: "Toplu işlerde kademeli indirim otomatik uygulanır: 11–20 kalemde %10, 21–30 kalemde %20, 31 ve üzeri kalemde %30 avantaj sağlanır.",
       deliv_lbl: "Teslim hızı",
       ad_nda: "Gizlilik Sözleşmesi (NDA)", ad_nda_s: "Verileriniz üçüncü kişilerle paylaşılmaz; yazılı ön sözleşme imzalanır.",
       ad_dfm: "Çift Göz Üretilebilirlik (DFM) Kontrolü", ad_dfm_s: "Teslim öncesinde ikinci bir mühendis tarafından imalat uygunluğu denetlenir.",
@@ -151,7 +151,7 @@
       st1: "Select a service", st2: "What will you send us?", st2_sub: "Your input data format directly affects modelling effort and estimated price.",
       st2_note: "Since this service involves creating a 3D model, a ready 3D CAD file cannot be selected as input.",
       st3: "Complexity tier, quantity & delivery speed", st4: "Additional options & guarantees",
-      qty_lbl: "Part / Sheet / Project Quantity", qty_hint: "Tiered volume discounts apply automatically for 11+ items.",
+      qty_lbl: "Part / Sheet / Project Quantity", qty_hint: "Tiered volume discounts apply automatically: 10% off for items 11–20, 20% off for items 21–30, and 30% off for 31+ items.",
       deliv_lbl: "Delivery speed",
       ad_nda: "Non-Disclosure Agreement (NDA)", ad_nda_s: "Your files are kept strictly confidential; written NDA signed on request.",
       ad_dfm: "Dual-Engineer DFM Check", ad_dfm_s: "Reviewed by a second engineer for shop-floor manufacturability before delivery.",
@@ -349,13 +349,13 @@
                 <div class="fld" style="margin-bottom:0">
                   <label for="q_qty">${esc(t("qty_lbl"))}</label>
                   <input id="q_qty" type="number" min="1" max="500" value="${Q.qty}">
-                  <small style="color:var(--mut);font-size:13px;margin-top:4px">${esc(t("qty_hint"))}</small>
                 </div>
                 <div class="fld" style="margin-bottom:0">
                   <label for="q_deliv">${esc(t("deliv_lbl"))}</label>
                   <select id="q_deliv">${D.teslim.map((x, i) => `<option value="${i}"${i === Q.delivIdx ? " selected" : ""}>${esc(L(x.ad))}${x.oran > 0 ? " (+%" + Math.round(x.oran * 100) + ")" : ""}</option>`).join("")}</select>
                 </div>
               </div>
+              <p style="color:var(--mut);font-size:13.5px;margin-top:10px">${esc(t("qty_hint"))}</p>
             </div>
             <div class="cstep glass">
               <div class="cstep-h"><span class="cstep-num">4</span><h3>${esc(t("st4"))}</h3></div>
